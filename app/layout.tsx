@@ -6,16 +6,25 @@ import Footer from "@/components/layout/Footer";
 import { ContactSettingsProvider } from "@/context/ContactSettingsContext";
 import { getProducts } from "@/lib/catalog";
 import { getSiteSettings } from "@/lib/settings";
+import JsonLd from "@/components/seo/JsonLd";
+import { company, SITE_URL } from "@/data/company";
 
 export const revalidate = 60;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Giantzfly, Indian Export Catalog",
-    template: "%s | Giantzfly",
+    default: "Indian Spices, Makhana & Dry Fruits Exporter | Giantzfly Exim LLP",
+    template: "%s | Giantzfly Exim LLP",
   },
   description:
-    "Giantzfly supplies Indian spices, dry fruits and makhana to global B2B buyers.",
+    "Giantzfly Exim LLP exports Indian spices, makhana and dry fruits to B2B buyers. FSSAI Central Licence, Spices Board registered, private label, EXW / FOB / CIF quotations.",
+  openGraph: {
+    type: "website",
+    siteName: "Giantzfly Exim LLP",
+    locale: "en_US",
+    images: ["/assets/hero.webp"],
+  },
 };
 
 export default async function RootLayout({
@@ -24,9 +33,30 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const [products, settings] = await Promise.all([getProducts(), getSiteSettings()]);
+  const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: company.legalName,
+    url: SITE_URL,
+    logo: `${SITE_URL}/logo.jpeg`,
+    email: settings.contactEmail,
+    telephone: settings.contactPhone,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: company.registeredOffice.street,
+      addressLocality: company.registeredOffice.locality,
+      addressRegion: company.registeredOffice.region,
+      postalCode: company.registeredOffice.postalCode,
+      addressCountry: company.registeredOffice.countryCode,
+    },
+    taxID: "27ABEFG7021J1ZE",
+    foundingDate: company.incorporated,
+    founder: company.partners.map((name) => ({ "@type": "Person", name })),
+  };
   return (
     <html lang="en" className="antialiased">
       <body className="antialiased">
+        <JsonLd data={organization} />
         <ContactSettingsProvider settings={settings}>
           <QuoteCartProvider>
             <Navbar products={products} />

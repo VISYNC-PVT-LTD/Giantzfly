@@ -408,8 +408,8 @@ export default function QuoteCartPage() {
               <div className={styles.buyerGrid}>
                 {(
                   [
-                    ["name", "Buyer name", "John Carter"],
-                    ["company", "Company", "Carter Foods LLC"],
+                    ["name", "Buyer name", "Your full name"],
+                    ["company", "Company", "Company name"],
                     ["country", "Country", "United Kingdom"],
                     ["email", "Email", "buyer@company.com"],
                     ["whatsapp", "WhatsApp", "+44 7XXX XXXXXX"],

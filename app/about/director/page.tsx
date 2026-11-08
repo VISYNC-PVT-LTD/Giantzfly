@@ -136,7 +136,7 @@ export default function DirectorPage() {
               <span className={b.cardTag}>Compliance</span>
               <h3 className={b.cardTitle}>Paperwork finished early</h3>
               <p className={b.cardText}>
-                FSSAI and APEDA credentials, phytosanitary and origin
+                FSSAI, IEC and Spices Board registrations, phytosanitary and origin
                 certificates, invoices and packing lists completed before the
                 booking, so customs is never the reason you wait.
               </p>

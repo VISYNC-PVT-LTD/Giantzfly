@@ -79,8 +79,8 @@ export default async function FinalCTA() {
             </div>
 
             <ul className={styles.chips}>
-              <li className={styles.chip}>FSSAI Certified</li>
-              <li className={styles.chip}>APEDA Registered</li>
+              <li className={styles.chip}>FSSAI Central Licence</li>
+              <li className={styles.chip}>Spices Board Registered</li>
               <li className={styles.chip}>Private Label Ready</li>
             </ul>
 

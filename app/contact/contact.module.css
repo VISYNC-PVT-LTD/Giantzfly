@@ -81,14 +81,14 @@
   margin-top: 2.5rem;
   border-top: 1px solid var(--border-light);
 }
-.grid li {
+.grid aside li {
   display: grid;
   grid-template-columns: 44px 1fr;
   padding: 1rem 0;
   border-bottom: 1px solid var(--border-light);
   font-weight: 650;
 }
-.grid li span {
+.grid aside li span {
   font-size: 0.65rem;
   color: var(--text-faint);
 }
@@ -118,6 +118,13 @@
 .contactCards strong {
   font-size: 0.72rem;
   overflow-wrap: anywhere;
+}
+.wideCard {
+  grid-column: 1 / -1;
+}
+.wideCard a {
+  color: var(--blue);
+  text-decoration: underline;
 }
 .formWrap {
   min-width: 0;

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { SiteSettings } from "@/lib/settings";
 import { exportMarkets } from "@/data/export-markets";
+import { company, registeredOfficeLine, registrations } from "@/data/company";
 import styles from "./Footer.module.css";
 
 export default function Footer({ settings }: { settings: SiteSettings }) {
@@ -26,18 +27,17 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
               <h4>Company</h4>
               <Link href="/about">About Us</Link>
               <Link href="/#core-values">Core Values</Link>
-              <Link href="/#why-choose-us">Why Giantzfly</Link>
+              <Link href="/certifications">Certifications &amp; Compliance</Link>
+              <Link href="/contact">Request a Quote</Link>
             </div>
 
             <div>
               <h4>Products</h4>
-              <Link href="/products">All Products</Link>
               <Link href="/products/whole-spices">Whole Spices</Link>
               <Link href="/products/powder-spices">Powder Spices</Link>
-              <Link href="/products/sprouted-atta">Sprouted Atta</Link>
-              <Link href="/products/dehydrated-fruits">Dehydrated Fruits</Link>
-              <Link href="/products/fruit-powders">Fruit Powders</Link>
-              <Link href="/products/dehydrated-vegetables">Dehydrated Vegetables</Link>
+              <Link href="/products/makhana">Makhana</Link>
+              <Link href="/products/dry-fruits">Dry Fruits</Link>
+              <Link href="/products">All Products</Link>
             </div>
 
             <div>
@@ -51,7 +51,7 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
               <h4>Contact</h4>
               <a href={settings.emailHref}>{settings.contactEmail}</a>
               <a href={settings.phoneHref}>{settings.contactPhone}</a>
-              <span>{settings.origin}</span>
+              <span>Trade desk: {settings.origin}</span>
               <a
                 href={settings.whatsappHref}
                 target="_blank"
@@ -62,6 +62,27 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
               <Link href="/contact">Business Enquiry</Link>
             </div>
           </div>
+        </div>
+
+        <div className={styles.legalBlock}>
+          <p>
+            <strong>{company.legalName}</strong> ({company.constitution}). Registered office:{" "}
+            {registeredOfficeLine}.
+          </p>
+          <p>
+            {registrations
+              .filter((r) => ["iec", "gst", "fssai", "rcmc"].includes(r.id))
+              .map((r) => (
+                <span key={r.id}>
+                  {r.id === "rcmc" ? "Spices Board" : r.id.toUpperCase()}: {r.number}
+                </span>
+              ))}
+          </p>
+          <p>
+            Prices, specifications and availability are confirmed in a written quotation.
+            Website content is not a binding offer.{" "}
+            <Link href="/certifications">Verify our registrations</Link>
+          </p>
         </div>
 
         <div className={styles.bottom}>

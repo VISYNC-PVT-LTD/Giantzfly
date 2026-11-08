@@ -474,7 +474,19 @@
   text-transform: uppercase;
 }
 
+.marketRow.specRow {
+  grid-template-columns: minmax(130px, 0.8fr) 2.5fr;
+}
+
+.docActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
 @media (max-width: 720px) {
+  .marketRow.specRow,
   .marketRow {
     grid-template-columns: 1fr;
     gap: 0.15rem;

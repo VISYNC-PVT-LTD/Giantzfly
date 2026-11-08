@@ -79,6 +79,25 @@
   color: var(--text-inverse);
   transform: translateX(3px);
 }
+.legalBlock {
+  display: grid;
+  gap: 0.5rem;
+  padding-bottom: 1.5rem;
+  color: var(--on-dark-soft);
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+.legalBlock strong {
+  color: var(--text-inverse);
+  font-weight: 600;
+}
+.legalBlock span + span::before {
+  content: " · ";
+}
+.legalBlock a {
+  color: var(--blue-light);
+  text-decoration: underline;
+}
 .bottom {
   border-top: 1px solid rgb(255 255 255 / 0.16);
   padding-top: 1.5rem;

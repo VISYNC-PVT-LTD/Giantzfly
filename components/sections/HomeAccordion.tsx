@@ -5,7 +5,7 @@ import styles from "./HomeAccordion.module.css";
 
 const ABOUT_INTRO = [
   "Giantzfly Exim LLP is an India-based export, import, sourcing and supply company focused on connecting quality Indian products with markets across the globe.",
-  "We work across multiple product categories including agricultural produce, spices, dry fruits, food products, herbal and wellness products, cosmetics, personal care products, and packaging solutions.",
+  "Our core export lines are Indian spices, makhana and dry fruits, supplied to buyer specification with private-label packaging and EXW, FOB or CIF quotations. Fresh produce, dehydrated products, personal care and packaging are additional sourcing capabilities offered on request.",
   "Our approach combines reliable sourcing, quality control, responsible packaging, competitive pricing and efficient supply-chain coordination to create dependable solutions for international buyers.",
   "We believe international trade is not simply about moving products from one country to another. It is about building trust, consistency and long-term business relationships.",
 ];
@@ -26,32 +26,32 @@ const ABOUT_SUBSECTIONS = [
     paragraphs: [],
     categories: [
       {
-        title: "Agricultural & Fresh Produce",
-        intro: "We source and supply selected agricultural products and fresh produce from India, including products such as:",
-        items: ["Onion", "Coconut", "Ginger", "Turmeric", "Pumpkin", "Elephant Foot Yam", "Other seasonal agricultural products"],
-        note: "Our objective is to connect international buyers with dependable Indian sourcing partners while maintaining product quality and appropriate export packaging.",
-      },
-      {
-        title: "Spices & Food Ingredients",
+        title: "Core line: Spices & Food Ingredients",
         intro: "We offer a growing range of Indian spices and food ingredients, including:",
         items: ["Turmeric", "Black Pepper", "Green Cardamom", "Coriander", "Cumin", "Ginger", "Red Chilli", "Mustard", "Other whole spices and processed ingredients"],
         note: "We work with qualified suppliers to support buyer-specific requirements for specifications, packaging and quantities.",
       },
       {
-        title: "Dry Fruits & Dried Products",
+        title: "Core line: Makhana & Dry Fruits",
         intro: "Our sourcing portfolio includes selected dry fruits and dried food products such as:",
         items: ["Cashews", "Raisins", "Dates", "Makhana", "Coconut products", "Other dried fruits and food ingredients"],
         note: "We focus on consistent sourcing, suitable packaging and export-ready supply.",
       },
       {
-        title: "Herbal, Wellness & Personal Care",
+        title: "Additional sourcing: Fresh Produce",
+        intro: "We source and supply selected agricultural products and fresh produce from India, including products such as:",
+        items: ["Onion", "Coconut", "Ginger", "Turmeric", "Pumpkin", "Elephant Foot Yam", "Other seasonal agricultural products"],
+        note: "Our objective is to connect international buyers with dependable Indian sourcing partners while maintaining product quality and appropriate export packaging.",
+      },
+      {
+        title: "Additional sourcing: Herbal & Personal Care",
         lead: "We are developing a portfolio of herbal, wellness, cosmetic and personal-care products designed for domestic and international markets.",
         intro: "Our capabilities include sourcing and developing products such as:",
         items: ["Herbal powders", "Moringa products", "Natural wellness products", "Face wash", "Body lotion", "Skincare products", "Personal-care products"],
         note: "We also explore private-label and customized product development opportunities for selected markets.",
       },
       {
-        title: "Packaging Solutions",
+        title: "Additional sourcing: Packaging",
         lead: "Packaging is an important part of our business ecosystem.",
         intro: "Through our packaging-focused capabilities, we support businesses with:",
         items: ["Printed packaging", "Plain packaging", "Corrugated boxes", "Cartons", "Labels", "Flexible packaging", "Product packaging development", "Packaging sourcing", "Packaging cost optimization"],

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import ProductCard from "@/components/product/ProductCard";
@@ -9,6 +10,13 @@ const art: Record<string, string> = Object.fromEntries(
 );
 
 export const revalidate = 60;
+
+export const metadata: Metadata = {
+  title: "Export Product Catalogue: Spices, Makhana, Dry Fruits",
+  description:
+    "Browse Indian whole spices, powder spices, makhana, cashews and dry fruits available for export, with origin, grade, MOQ and packaging for each product.",
+  alternates: { canonical: "/products" },
+};
 
 export default async function ProductsPage({
   searchParams,

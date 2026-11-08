@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/seo/JsonLd";
+import { SITE_URL } from "@/data/company";
 import Link from "next/link";
 import ProductCard from "@/components/product/ProductCard";
 import { categories, getCategoryMeta, getProductsByCategory } from "@/lib/catalog";
@@ -8,6 +11,21 @@ export function generateStaticParams() {
   return categories.map((category) => ({ category: category.slug }));
 }
 export const revalidate = 60;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ category: string }>;
+}): Promise<Metadata> {
+  const { category } = await params;
+  const meta = getCategoryMeta(category);
+  if (!meta) return {};
+  return {
+    title: `${meta.name} Exporter from India`,
+    description: meta.description,
+    alternates: { canonical: `/products/${category}` },
+  };
+}
 
 export default async function CategoryPage({
   params,
@@ -20,8 +38,18 @@ export default async function CategoryPage({
   const items = await getProductsByCategory(category);
   const withOrigin = items.filter((item) => item.productionArea);
   const showPotential = withOrigin.some((item) => item.exportPotential);
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Products", item: `${SITE_URL}/products` },
+      { "@type": "ListItem", position: 3, name: meta.name, item: `${SITE_URL}/products/${category}` },
+    ],
+  };
   return (
     <>
+      <JsonLd data={breadcrumb} />
       <section className={`page-hero ${styles.pageHero}`}>
         <div className="container">
           <span className="eyebrow">{meta.name}</span>

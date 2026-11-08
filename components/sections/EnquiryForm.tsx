@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { useContactSettings } from "@/context/ContactSettingsContext";
 import styles from "./EnquiryForm.module.css";
 
@@ -18,7 +19,7 @@ const CATEGORIES = [
 ];
 
 const QUANTITIES = [
-  "Trial Order (from 2 kg)",
+  "Sample only",
   "100–500 kg",
   "500 kg–1 MT",
   "1–5 MT",
@@ -34,6 +35,23 @@ const PACKAGING = [
   "Private Label",
   "Custom Packaging",
   "Not Required",
+];
+
+const INCOTERMS = ["EXW", "FOB", "CFR", "CIF", "Not sure"];
+
+/** Request types a product page can pre-select through ?request=. */
+const REQUEST_LABELS: Record<string, string> = {
+  quote: "Quotation",
+  sample: "Sample",
+  coa: "Certificate of Analysis (COA)",
+  spec: "Specification sheet",
+};
+
+const PROMISES = [
+  "Response within one business day",
+  "NDA available on request",
+  "Specifications treated confidentially",
+  "No marketing emails",
 ];
 
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
@@ -54,27 +72,49 @@ function fileToBase64(file: File): Promise<string> {
   });
 }
 
+const EMPTY_FORM = {
+  productSpec: "",
+  quantity: "",
+  targetPort: "",
+  email: "",
+  whatsapp: "",
+  name: "",
+  company: "",
+  country: "",
+  city: "",
+  lookingFor: "",
+  packaging: "",
+  incoterm: "",
+  deliveryDate: "",
+  message: "",
+};
+
+/** Product pages link here with ?product=<name>&request=<sample|coa|spec|quote>. */
 export default function EnquiryForm() {
+  return (
+    <Suspense fallback={<FormBody product="" request="" />}>
+      <PrefilledForm />
+    </Suspense>
+  );
+}
+
+function PrefilledForm() {
+  const params = useSearchParams();
+  const product = params.get("product")?.slice(0, 120) ?? "";
+  const request = params.get("request") ?? "";
+  // key remounts the form when a different product link is followed.
+  return <FormBody key={`${product}|${request}`} product={product} request={request} />;
+}
+
+function FormBody({ product, request }: { product: string; request: string }) {
   const settings = useContactSettings();
+  const [step, setStep] = useState<1 | 2>(1);
   const [status, setStatus] = useState<Status>("idle");
   const [sendError, setSendError] = useState("");
   const [fileError, setFileError] = useState("");
-  const [form, setForm] = useState({
-    name: "",
-    company: "",
-    email: "",
-    whatsapp: "",
-    country: "",
-    city: "",
-    lookingFor: "",
-    productSpec: "",
-    quantity: "",
-    targetPort: "",
-    packaging: "",
-    message: "",
-  });
+  const requestType = REQUEST_LABELS[request] ?? "";
+  const [form, setForm] = useState({ ...EMPTY_FORM, productSpec: product });
   const [file, setFile] = useState<File | null>(null);
-  const [quantityOpen, setQuantityOpen] = useState(false);
 
   function update<K extends keyof typeof form>(key: K, value: string) {
     setForm((p) => ({ ...p, [key]: value }));
@@ -91,8 +131,7 @@ export default function EnquiryForm() {
     setFile(f);
   }
 
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
+  async function send() {
     if (status === "loading") return;
     setStatus("loading");
     setSendError("");
@@ -100,19 +139,21 @@ export default function EnquiryForm() {
     let sent = false;
     let readingAttachment = Boolean(file);
     try {
-      const attachment = file
-        ? { name: file.name, content: await fileToBase64(file) }
-        : null;
+      const attachment = file ? { name: file.name, content: await fileToBase64(file) } : null;
       readingAttachment = false;
+
+      const message = [requestType ? `Request: ${requestType}` : "", form.message]
+        .filter(Boolean)
+        .join("\n\n");
 
       const res = await fetch("/api/enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, attachment }),
+        body: JSON.stringify({ ...form, message, attachment }),
       });
       if (!res.ok) {
         setSendError(res.status === 400
-          ? "Please check your contact details, required fields and attachment, then try again."
+          ? "Please check your email, product, destination and attachment, then try again."
           : "The enquiry form is temporarily unavailable. Please try again later.");
         return;
       }
@@ -128,11 +169,21 @@ export default function EnquiryForm() {
     }
   }
 
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const submitter = (e.nativeEvent as SubmitEvent).submitter as HTMLButtonElement | null;
+    if (step === 1 && submitter?.value === "details") {
+      setStep(2);
+      return;
+    }
+    void send();
+  }
+
   if (status === "success") {
     return (
       <div className={styles.card}>
         <p className={styles.success}>
-          Enquiry sent, our team will get back to you within 48 hours.
+          Enquiry received. Our trade desk replies within one business day.
         </p>
       </div>
     );
@@ -140,190 +191,165 @@ export default function EnquiryForm() {
 
   return (
     <form className={styles.card} onSubmit={handleSubmit}>
-      <h3 className={styles.heading}>Send Your Enquiry</h3>
+      <div className={styles.stepHead}>
+        <h3 className={styles.heading}>
+          {step === 1 ? "Quick enquiry" : "Quotation details"}
+        </h3>
+        <span className={styles.stepCount}>Step {step} of 2</span>
+      </div>
       <p className={styles.sub}>
-        Please provide your business and product requirements.
+        {step === 1
+          ? "Four details are enough for a first reply. Add specifications in step 2 if you have them."
+          : "Optional. More detail gives you a firmer price on the first reply."}
       </p>
+      {requestType && (
+        <p className={styles.requestTag}>Request: {requestType}</p>
+      )}
 
-      <div className={styles.sectionLabel}>Contact Details</div>
-      <div className={styles.contactGrid}>
-        <label className={styles.field}>
-          <span className={styles.labelText}>Full Name<span className={styles.req}>*</span></span>
-          <input
-            required
-            placeholder="Enter your full name"
-            value={form.name}
-            onChange={(e) => update("name", e.target.value)}
-          />
-        </label>
-        <label className={styles.field}>
-          <span className={styles.labelText}>Company Name<span className={styles.req}>*</span></span>
-          <input
-            required
-            placeholder="Enter your company name"
-            value={form.company}
-            onChange={(e) => update("company", e.target.value)}
-          />
-        </label>
-        <label className={styles.field}>
-          <span className={styles.labelText}>Business Email<span className={styles.req}>*</span></span>
-          <input
-            required
-            type="email"
-            placeholder="name@company.com"
-            value={form.email}
-            onChange={(e) => update("email", e.target.value)}
-          />
-        </label>
-        <label className={styles.field}>
-          <span className={styles.labelText}>WhatsApp / Phone<span className={styles.req}>*</span></span>
-          <input
-            required
-            placeholder="+91 XXXXX XXXXX"
-            value={form.whatsapp}
-            onChange={(e) => update("whatsapp", e.target.value)}
-          />
-        </label>
-        <label className={styles.field}>
-          <span className={styles.labelText}>Country<span className={styles.req}>*</span></span>
-          <input
-            required
-            placeholder="Select your country"
-            value={form.country}
-            onChange={(e) => update("country", e.target.value)}
-          />
-        </label>
-        <label className={styles.field}>
-          City
-          <input
-            placeholder="City"
-            value={form.city}
-            onChange={(e) => update("city", e.target.value)}
-          />
-        </label>
-      </div>
-
-      <div className={styles.sectionLabel}>Product & Business Requirement</div>
-      <div className={styles.requirementGrid}>
-        <label className={styles.field}>
-          <span className={styles.labelText}>What Are You Looking For?<span className={styles.req}>*</span></span>
-          <select
-            required
-            value={form.lookingFor}
-            onChange={(e) => update("lookingFor", e.target.value)}
-          >
-            <option value="" disabled>
-              Select a category
-            </option>
-            {CATEGORIES.map((c) => (
-              <option key={c} value={c}>
-                {c}
-              </option>
-            ))}
-          </select>
-        </label>
-
-        <label className={styles.field}>
-          <span className={styles.labelText}>Product Name / Specification<span className={styles.req}>*</span></span>
-          <input
-            required
-            placeholder="Example: Turmeric Fingers, 5% moisture, export grade"
-            value={form.productSpec}
-            onChange={(e) => update("productSpec", e.target.value)}
-          />
-        </label>
-      </div>
-
-      <div className={`${styles.accordion} ${quantityOpen ? styles.accordionOpen : ""}`}>
-        <button
-          type="button"
-          className={styles.accordionHeader}
-          aria-expanded={quantityOpen}
-          aria-controls="quantity-panel"
-          onClick={() => setQuantityOpen((o) => !o)}
-        >
-          <span className={styles.labelText}>
-            Quantity<span className={styles.req}>*</span>
-          </span>
-          <span className={styles.accordionValue}>
-            {form.quantity || "Select quantity"}
-          </span>
-          <span className={styles.chevron} aria-hidden="true" />
-        </button>
-        <div id="quantity-panel" className={styles.accordionPanelWrap}>
-          <div className={styles.accordionPanelInner}>
-            <div className={styles.pillRow}>
-              {QUANTITIES.map((q) => (
-                <button
-                  type="button"
-                  key={q}
-                  className={`${styles.pill} ${form.quantity === q ? styles.pillActive : ""}`}
-                  onClick={() => {
-                    update("quantity", form.quantity === q ? "" : q);
-                  }}
-                >
-                  {q}
-                </button>
-              ))}
-            </div>
-          </div>
+      {step === 1 ? (
+        <div className={styles.requirementGrid}>
+          <label className={styles.field}>
+            <span className={styles.labelText}>Product<span className={styles.req}>*</span></span>
+            <input
+              required
+              placeholder="Example: Turmeric fingers, cashew W240"
+              value={form.productSpec}
+              onChange={(e) => update("productSpec", e.target.value)}
+            />
+          </label>
+          <label className={styles.field}>
+            Quantity
+            <select value={form.quantity} onChange={(e) => update("quantity", e.target.value)}>
+              <option value="">Select quantity</option>
+              {QUANTITIES.map((q) => <option key={q} value={q}>{q}</option>)}
+            </select>
+          </label>
+          <label className={styles.field}>
+            <span className={styles.labelText}>Destination country / port<span className={styles.req}>*</span></span>
+            <input
+              required
+              placeholder="Example: Jebel Ali, UAE"
+              value={form.targetPort}
+              onChange={(e) => update("targetPort", e.target.value)}
+            />
+          </label>
+          <label className={styles.field}>
+            <span className={styles.labelText}>Business email<span className={styles.req}>*</span></span>
+            <input
+              required
+              type="email"
+              placeholder="name@company.com"
+              value={form.email}
+              onChange={(e) => update("email", e.target.value)}
+            />
+          </label>
+          <label className={`${styles.field} ${styles.full}`}>
+            WhatsApp (optional)
+            <input
+              placeholder="+971 50 000 0000"
+              value={form.whatsapp}
+              onChange={(e) => update("whatsapp", e.target.value)}
+            />
+          </label>
         </div>
-      </div>
-
-      <label className={styles.field}>
-        <span className={styles.labelText}>Target Country / Port<span className={styles.req}>*</span></span>
-        <input
-          required
-          placeholder="Example: Dubai, UAE / Jebel Ali Port"
-          value={form.targetPort}
-          onChange={(e) => update("targetPort", e.target.value)}
-        />
-      </label>
-
-      <div className={styles.field}>
-        Packaging Requirement
-        <div className={styles.radioGrid}>
-          {PACKAGING.map((p) => (
-            <label key={p} className={styles.radioOption}>
-              <input
-                type="radio"
-                name="packaging"
-                checked={form.packaging === p}
-                onChange={() => update("packaging", p)}
-              />
-              {p}
+      ) : (
+        <>
+          <div className={styles.contactGrid}>
+            <label className={styles.field}>
+              Full name
+              <input value={form.name} onChange={(e) => update("name", e.target.value)} />
             </label>
-          ))}
-        </div>
+            <label className={styles.field}>
+              Company
+              <input value={form.company} onChange={(e) => update("company", e.target.value)} />
+            </label>
+            <label className={styles.field}>
+              Country
+              <input value={form.country} onChange={(e) => update("country", e.target.value)} />
+            </label>
+          </div>
+
+          <div className={styles.requirementGrid}>
+            <label className={styles.field}>
+              Category
+              <select value={form.lookingFor} onChange={(e) => update("lookingFor", e.target.value)}>
+                <option value="">Select a category</option>
+                {CATEGORIES.map((c) => <option key={c} value={c}>{c}</option>)}
+              </select>
+            </label>
+            <label className={styles.field}>
+              Incoterm
+              <select value={form.incoterm} onChange={(e) => update("incoterm", e.target.value)}>
+                <option value="">Select Incoterm</option>
+                {INCOTERMS.map((t) => <option key={t} value={t}>{t}</option>)}
+              </select>
+            </label>
+            <label className={styles.field}>
+              Required delivery date
+              <input
+                type="month"
+                value={form.deliveryDate}
+                onChange={(e) => update("deliveryDate", e.target.value)}
+              />
+            </label>
+            <label className={styles.field}>
+              Packaging
+              <select value={form.packaging} onChange={(e) => update("packaging", e.target.value)}>
+                <option value="">Select packaging</option>
+                {PACKAGING.map((p) => <option key={p} value={p}>{p}</option>)}
+              </select>
+            </label>
+          </div>
+
+          <label className={styles.field}>
+            Specification and notes
+            <textarea
+              placeholder="Grade, moisture, purity, mesh size, labelling, testing parameters, target price."
+              value={form.message}
+              onChange={(e) => update("message", e.target.value)}
+            />
+          </label>
+
+          <label className={styles.field}>
+            Upload specification
+            <input
+              className={styles.fileInput}
+              type="file"
+              accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png"
+              onChange={onFileChange}
+            />
+            <span className={styles.hint}>PDF, DOC, DOCX, XLS, XLSX, JPG, PNG, max 10 MB</span>
+            {fileError && <span className={styles.fileError}>{fileError}</span>}
+          </label>
+        </>
+      )}
+
+      <div className={styles.actionsRow}>
+        {step === 1 ? (
+          <>
+            <button type="submit" value="send" className={styles.submit} disabled={status === "loading"}>
+              {status === "loading" ? "Sending…" : "Send quick enquiry →"}
+            </button>
+            <button type="submit" value="details" className={styles.secondary} disabled={status === "loading"}>
+              Add specifications
+            </button>
+          </>
+        ) : (
+          <>
+            <button type="submit" value="send" className={styles.submit} disabled={status === "loading"}>
+              {status === "loading" ? "Sending…" : "Send enquiry →"}
+            </button>
+            <button type="button" className={styles.secondary} onClick={() => setStep(1)}>
+              ← Back
+            </button>
+          </>
+        )}
       </div>
 
-      <div className={styles.sectionLabel}>Your Message</div>
-      <label className={styles.field}>
-        Tell Us About Your Requirement
-        <textarea
-          placeholder="Please share product specifications, quantity, packaging requirements, destination market and expected delivery timeline."
-          value={form.message}
-          onChange={(e) => update("message", e.target.value)}
-        />
-      </label>
+      <ul className={styles.promises}>
+        {PROMISES.map((p) => <li key={p}>{p}</li>)}
+      </ul>
 
-      <label className={styles.field}>
-        Upload Product Specification / Requirement
-        <input
-          className={styles.fileInput}
-          type="file"
-          accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png"
-          onChange={onFileChange}
-        />
-        <span className={styles.hint}>
-          PDF, DOC, DOCX, XLS, XLSX, JPG, PNG, max 10 MB
-        </span>
-        {fileError && <span className={styles.fileError}>{fileError}</span>}
-      </label>
-
-      <button type="submit" className={styles.submit} disabled={status === "loading"}>
-        {status === "loading" ? "Sending…" : "Send My Enquiry →"}
-      </button>
       {status === "error" && (
         <p className={styles.error} role="alert">
           {sendError}{" "}You can also email{" "}

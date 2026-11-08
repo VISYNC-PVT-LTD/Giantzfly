@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +6,9 @@ import { getProductBySlug, getRelatedProducts } from "@/lib/catalog";
 import ProductQuoteActions from "@/components/product/ProductQuoteActions";
 import QuoteProductLink from "@/components/product/QuoteProductLink";
 import { exportMarkets } from "@/data/export-markets";
+import { company, SITE_URL } from "@/data/company";
+import JsonLd from "@/components/seo/JsonLd";
+import { getCategoryMeta } from "@/lib/catalog";
 import ProductImageCarousel from "./ProductImageCarousel";
 import styles from "./detail.module.css";
 
@@ -16,16 +20,82 @@ export function generateStaticParams() {
 export const revalidate = 60;
 export const dynamicParams = true;
 
-export default async function ProductDetailPage({
-  params,
-}: {
-  params: Promise<{ category: string; slug: string }>;
-}) {
+type Params = { params: Promise<{ category: string; slug: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { category, slug } = await params;
+  const product = await getProductBySlug(category, slug);
+  if (!product) return {};
+  const origin = product.productionArea || product.origin;
+  const title = `${product.name} Exporter from India${product.grade ? `, ${product.grade}` : ""}`;
+  const description = [
+    product.shortDescription,
+    origin ? `Origin: ${origin}.` : "",
+    product.moq ? `MOQ ${product.moq} ${product.moqUnit}.` : "",
+    "EXW / FOB / CIF quotations, samples and COA on request.",
+  ].filter(Boolean).join(" ").slice(0, 300);
+  return {
+    title,
+    description,
+    alternates: { canonical: `/products/${category}/${slug}` },
+    openGraph: { title, description, images: [product.image] },
+  };
+}
+
+export default async function ProductDetailPage({ params }: Params) {
   const { category, slug } = await params;
   const product = await getProductBySlug(category, slug);
   if (!product) notFound();
 
   const relatedProducts = await getRelatedProducts(category, slug);
+  const categoryName = getCategoryMeta(category)?.name ?? category.replaceAll("-", " ");
+  const productUrl = `${SITE_URL}/products/${category}/${slug}`;
+  const absoluteImage = product.image.startsWith("/") ? `${SITE_URL}${product.image}` : product.image;
+  const enquiryHref = (request: string) =>
+    `/contact?${new URLSearchParams({ product: product.name, request }).toString()}`;
+
+  const structuredData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: product.name,
+      description: product.description || product.shortDescription,
+      image: [absoluteImage],
+      url: productUrl,
+      category: categoryName,
+      brand: { "@type": "Brand", name: "Giantzfly" },
+      manufacturer: { "@type": "Organization", name: company.legalName, url: SITE_URL },
+      countryOfOrigin: { "@type": "Country", name: "India" },
+      ...(product.hsCode ? { additionalProperty: [{ "@type": "PropertyValue", name: "HS code", value: product.hsCode }] } : {}),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Products", item: `${SITE_URL}/products` },
+        { "@type": "ListItem", position: 3, name: categoryName, item: `${SITE_URL}/products/${category}` },
+        { "@type": "ListItem", position: 4, name: product.name, item: productUrl },
+      ],
+    },
+  ];
+
+  // Only fields with real data are shown; nothing here is a default number.
+  const specRows = [
+    { label: "Production area", value: product.productionArea || product.origin },
+    { label: "Grade", value: product.grade },
+    { label: "Value addition", value: product.valueAddition },
+    { label: "Minimum order", value: product.moqOptions?.length ? product.moqOptions[0] : product.moq ? `${product.moq} ${product.moqUnit}` : "" },
+    { label: "Packaging", value: product.packagingOptions.join(", ") },
+    { label: "Quantity available", value: product.quantityAvailable },
+    { label: "HS code", value: product.hsCode },
+    { label: "Shelf life", value: product.shelfLife },
+    { label: "Lead time", value: product.leadTime },
+    { label: "Incoterms", value: "EXW, FOB, CFR, CIF" },
+    { label: "Export port", value: company.exportPort },
+    { label: "Registrations", value: product.certifications.join(", ") },
+    { label: "Testing", value: "Independent laboratory testing arranged on request, against parameters agreed with the buyer" },
+  ].filter((row): row is { label: string; value: string } => Boolean(row.value));
 
   const tradeTerms = [
     {
@@ -53,6 +123,7 @@ export default async function ProductDetailPage({
 
   return (
     <div className={styles.page}>
+      <JsonLd data={structuredData} />
       <section className="container">
         <div className={styles.top}>
           <div className={styles.gallery}>
@@ -110,6 +181,12 @@ export default async function ProductDetailPage({
             <div className={styles.actions}>
               <ProductQuoteActions product={product} />
             </div>
+
+            <div className={styles.docActions}>
+              <Link href={enquiryHref("spec")} className="btn btn-ghost">Request specification</Link>
+              <Link href={enquiryHref("coa")} className="btn btn-ghost">Request COA</Link>
+              <Link href={enquiryHref("sample")} className="btn btn-ghost">Order a sample</Link>
+            </div>
           </div>
         </div>
       </section>
@@ -127,6 +204,22 @@ export default async function ProductDetailPage({
             ) : (
               <p className={styles.body}>{product.description}</p>
             )}
+          </div>
+
+          <div className={styles.block}>
+            <h2 className={styles.blockHead}>Specification summary</h2>
+            <div className={styles.marketTable} role="table" aria-label={`${product.name} specification`}>
+              {specRows.map((row) => (
+                <div key={row.label} className={`${styles.marketRow} ${styles.specRow}`} role="row">
+                  <strong role="rowheader">{row.label}</strong>
+                  <span role="cell">{row.value}</span>
+                </div>
+              ))}
+            </div>
+            <p className={styles.body}>
+              Numerical limits (moisture, purity, count, residue) are fixed per order in the quotation
+              and backed by a laboratory report. <Link href={enquiryHref("spec")}>Ask for the full specification sheet</Link>.
+            </p>
           </div>
 
           <div className={styles.block}>

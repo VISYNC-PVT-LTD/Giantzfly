@@ -5,10 +5,4 @@
 # After editing, run:  npm run reviews:upload
 # (needs SANITY_API_TOKEN, NEXT_PUBLIC_SANITY_PROJECT_ID, NEXT_PUBLIC_SANITY_DATASET in .env.local)
 
-name: John Carter
-company: Carter Foods LLC
-country: United Kingdom
-rating: 5
-date: 2026-06-01
-text: Consistent quality shipment after shipment. Documentation was always ready before the vessel sailed.
----
+# Add only real, permission-based buyer reviews below.

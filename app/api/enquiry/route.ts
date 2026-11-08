@@ -10,8 +10,9 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Invalid JSON request." }, { status: 400 });
   }
   const validation = validateMailFields(body,
-    ["name", "company", "email", "whatsapp", "country", "lookingFor", "productSpec", "targetPort"],
-    ["city", "quantity", "packaging", "message"],
+    // Step 1 (quick enquiry) needs only these; step 2 adds the optional details.
+    ["email", "productSpec", "targetPort"],
+    ["name", "company", "whatsapp", "country", "city", "lookingFor", "quantity", "packaging", "incoterm", "deliveryDate", "message"],
   );
   if (!validation.ok) {
     return NextResponse.json({ error: validation.error }, { status: 400 });
@@ -28,6 +29,8 @@ export async function POST(req: NextRequest) {
     quantity,
     targetPort,
     packaging,
+    incoterm,
+    deliveryDate,
     message,
   } = validation.data;
 
@@ -62,11 +65,11 @@ export async function POST(req: NextRequest) {
       body: JSON.stringify({
         sender: { name: "Giantzfly", email: mail.senderEmail },
         to: [{ email: settings.contactEmail, name: "Giantzfly" }],
-        replyTo: { email, name },
-        subject: `New Export Enquiry — ${company} (${productSpec})`,
+        replyTo: { email, name: name || email },
+        subject: `New Export Enquiry — ${company || name || email} (${productSpec})`,
         htmlContent: buildEmailHtml({
           name, company, email, whatsapp, country, city,
-          lookingFor, productSpec, quantity, targetPort, packaging, message,
+          lookingFor, productSpec, quantity, targetPort, packaging, incoterm, deliveryDate, message,
         }),
         ...(attachment ? { attachment: [attachment] } : {}),
       }),
@@ -108,6 +111,8 @@ function buildEmailHtml(f: {
   quantity?: string;
   targetPort: string;
   packaging?: string;
+  incoterm?: string;
+  deliveryDate?: string;
   message?: string;
 }): string {
   const rows = [
@@ -122,6 +127,8 @@ function buildEmailHtml(f: {
     row("Quantity", f.quantity ?? ""),
     row("Target Country / Port", f.targetPort),
     row("Packaging Requirement", f.packaging ?? ""),
+    row("Incoterm", f.incoterm ?? ""),
+    row("Required Delivery", f.deliveryDate ?? ""),
   ].join("");
 
   const messageBlock = f.message?.trim()
@@ -138,7 +145,7 @@ function buildEmailHtml(f: {
         <tr>
           <td style="background:#0f2341;padding:32px 40px;">
             <p style="margin:0;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#7db9e8;font-weight:700;">New Export Enquiry</p>
-            <h1 style="margin:8px 0 0;font-size:24px;font-weight:700;color:#ffffff;">${escapeHtml(f.company)}</h1>
+            <h1 style="margin:8px 0 0;font-size:24px;font-weight:700;color:#ffffff;">${escapeHtml(f.company || f.name || "Quick enquiry")}</h1>
           </td>
         </tr>
         <tr>

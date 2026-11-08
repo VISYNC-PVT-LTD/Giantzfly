@@ -617,6 +617,26 @@
   animation: heroRise 1s 0.58s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.heroTrust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgb(255 255 255 / 0.68);
+  animation: heroRise 1s 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.heroTrust li::before {
+  content: "✓";
+  margin-right: 0.4rem;
+  color: var(--blue-light, #8fc7ff);
+}
+
 .heroPrimary,
 .heroSecondary {
   display: inline-flex;
@@ -735,6 +755,7 @@
   .heroTitle span,
   .heroText,
   .heroActions,
+  .heroTrust,
   .heroMedia img {
     animation: none;
   }
