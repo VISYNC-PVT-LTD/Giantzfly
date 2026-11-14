@@ -1,5 +1,7 @@
 # Buyer reviews — one block per review, separated by a line of ---
 # Fields: name, company, country, rating (1-5), date (YYYY-MM-DD), text
+# Optional case-study fields: product, orderSize, packaging, scope, result
+# verified: true  -> shows "Verified buyer". Use ONLY after you checked the buyer and have written permission.
 # Keep "text" on a single line.
 #
 # After editing, run:  npm run reviews:upload

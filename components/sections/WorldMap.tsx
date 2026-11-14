@@ -135,7 +135,7 @@ export default function WorldMap() {
           <div>
             <span className={styles.eyebrow}>Global reach</span>
             <h2 id="global-reach-heading" className={styles.title}>
-              Indian origins. <span className={styles.titleSoft}>Gulf and South Asia, first.</span>
+              Indian origins. Gulf and South Asia, first.
             </h2>
           </div>
           <p id="global-reach-description" className={styles.lead}>
@@ -234,7 +234,7 @@ export default function WorldMap() {
               <div className={styles.hubLabel} style={{ left: `${(hub.x / VIEW_W) * 100}%`, top: `${(hub.y / VIEW_H) * 100}%` }}>
                 <div className={styles.hubLabelInner}>
                   <strong>{HUB.city}</strong>
-                  <em>{HUB.region}, {HUB.country}</em>
+                  <span className={styles.sub}>{HUB.region}, {HUB.country}</span>
                 </div>
               </div>
               {destinations.map((destination) => (
@@ -253,7 +253,7 @@ export default function WorldMap() {
                   <span className={styles.destPin} aria-hidden="true" />
                   <span className={styles.destText}>
                     <strong>{destination.country}</strong>
-                    <em>{destination.city}</em>
+                    <span className={styles.sub}>{destination.city}</span>
                   </span>
                 </button>
               ))}

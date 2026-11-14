@@ -34,6 +34,20 @@ export interface Product {
   valueAddition?: string;
   /** Display price, e.g. "₹420 / kg". Absent means price on request. */
   pricePerUnit?: string;
+  /** Form / cut. Shown only when filled in. */
+  form?: string;
+  /** Crop Season. Shown only when filled in. */
+  cropSeason?: string;
+  /** Moisture Limit. Shown only when filled in. */
+  moistureLimit?: string;
+  /** Purity. Shown only when filled in. */
+  purity?: string;
+  /** Size / Count. Shown only when filled in. */
+  sizeCount?: string;
+  /** Monthly Supply Capacity. Shown only when filled in. */
+  monthlyCapacity?: string;
+  /** Container Loading. Shown only when filled in. */
+  containerLoading?: string;
 }
 
 export interface QuoteItem {

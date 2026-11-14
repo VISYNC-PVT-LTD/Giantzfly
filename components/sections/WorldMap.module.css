@@ -43,11 +43,6 @@
   color: var(--navy);
 }
 
-.titleSoft {
-  color: var(--text-muted);
-  font-weight: 500;
-}
-
 .lead {
   font-size: 1rem;
   line-height: 1.75;
@@ -223,8 +218,7 @@
   color: var(--navy);
 }
 
-.hubLabelInner em {
-  font-style: normal;
+.hubLabelInner .sub {
   font-size: 0.62rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -309,8 +303,7 @@
   color: var(--navy);
 }
 
-.destText em {
-  font-style: normal;
+.destText .sub {
   font-size: 0.62rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -443,7 +436,7 @@
     font-size: 0.7rem;
   }
 
-  .hubLabelInner em {
+  .hubLabelInner .sub {
     font-size: 0.6rem;
     letter-spacing: 0;
   }

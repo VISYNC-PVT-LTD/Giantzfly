@@ -12,9 +12,9 @@ const art: Record<string, string> = Object.fromEntries(
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: "Export Product Catalogue: Spices, Makhana, Dry Fruits",
+  title: "Export Product Catalogue: Spices, Sprouted Atta, Dehydrated Fruits, Makhana",
   description:
-    "Browse Indian whole spices, powder spices, makhana, cashews and dry fruits available for export, with origin, grade, MOQ and packaging for each product.",
+    "Browse Indian spices, sprouted atta, dehydrated fruits and vegetables, fruit powders, makhana and dry fruits available for export, with origin, grade, MOQ and packaging for each product.",
   alternates: { canonical: "/products" },
 };
 
@@ -41,7 +41,7 @@ export default async function ProductsPage({
           <h1>
             Clear specifications.
             <br />
-            <em>Compact decisions.</em>
+            Compact decisions.
           </h1>
           <p>
             Origin, grade, MOQ and packaging, without oversized cards or retail

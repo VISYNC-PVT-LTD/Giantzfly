@@ -61,3 +61,7 @@ changes/
 # only redacted web copies are published
 /public/assets/certificates/*
 !/public/assets/certificates/web/
+
+# source photos and scratch
+/public/products/png/
+/all.txt

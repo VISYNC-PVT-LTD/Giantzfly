@@ -21,7 +21,7 @@ export default function ContactPage() {
           <h1>
             Tell us what you’re
             <br />
-            <em>looking to source.</em>
+            looking to source.
           </h1>
           <p>
             Share your product, grade, quantity, destination and packaging

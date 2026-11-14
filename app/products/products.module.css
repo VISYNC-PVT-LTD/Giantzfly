@@ -30,10 +30,6 @@
   line-height: 0.98;
   letter-spacing: -0.045em;
 }
-.hero h1 em {
-  font-style: normal;
-  color: var(--blue);
-}
 .hero p:last-child {
   max-width: 560px;
   color: var(--text-muted);

@@ -81,9 +81,8 @@
   color: var(--navy);
 }
 
-.row em {
+.row .sub {
   display: block;
-  font-style: normal;
   font-size: 0.78rem;
   color: var(--text-muted);
 }

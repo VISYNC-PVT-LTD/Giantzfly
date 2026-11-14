@@ -61,6 +61,12 @@ async function upload() {
       rating: r.rating ? Number(r.rating) : 5,
       text: r.text,
       date: r.date || new Date().toISOString().slice(0, 10),
+      verified: r.verified === "true",
+      product: r.product || undefined,
+      orderSize: r.orderSize || undefined,
+      packaging: r.packaging || undefined,
+      scope: r.scope || undefined,
+      result: r.result || undefined,
     });
   }
 

@@ -223,7 +223,6 @@ function StackCard({ slide, i, progress, total }) {
                   fontFamily: "var(--font-montserrat)",
                   fontSize: "var(--text-lg)",
                   fontWeight: 500,
-                  fontStyle: "italic",
                   color: slide.color,
                   marginBottom: "clamp(1rem, 1vw, 1rem)",
                   letterSpacing: "-0.01em",

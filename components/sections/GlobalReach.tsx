@@ -84,7 +84,7 @@ function Stat({
     <div className={styles.stat}>
       <span className={styles.statValue}>
         {current}
-        <em>{suffix}</em>
+        <span className={styles.sub}>{suffix}</span>
       </span>
       <strong className={styles.statLabel}>{label}</strong>
       <small className={styles.statNote}>{note}</small>

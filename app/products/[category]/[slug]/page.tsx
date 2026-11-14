@@ -84,6 +84,13 @@ export default async function ProductDetailPage({ params }: Params) {
   const specRows = [
     { label: "Production area", value: product.productionArea || product.origin },
     { label: "Grade", value: product.grade },
+    { label: "Form", value: product.form },
+    { label: "Crop season", value: product.cropSeason },
+    { label: "Moisture limit", value: product.moistureLimit },
+    { label: "Purity", value: product.purity },
+    { label: "Size / count", value: product.sizeCount },
+    { label: "Monthly supply", value: product.monthlyCapacity },
+    { label: "Container loading", value: product.containerLoading },
     { label: "Value addition", value: product.valueAddition },
     { label: "Minimum order", value: product.moqOptions?.length ? product.moqOptions[0] : product.moq ? `${product.moq} ${product.moqUnit}` : "" },
     { label: "Packaging", value: product.packagingOptions.join(", ") },
@@ -183,6 +190,7 @@ export default async function ProductDetailPage({ params }: Params) {
             </div>
 
             <div className={styles.docActions}>
+              <Link href={`/products/${product.category}/${product.slug}/spec`} className="btn btn-ghost">Download spec sheet</Link>
               <Link href={enquiryHref("spec")} className="btn btn-ghost">Request specification</Link>
               <Link href={enquiryHref("coa")} className="btn btn-ghost">Request COA</Link>
               <Link href={enquiryHref("sample")} className="btn btn-ghost">Order a sample</Link>

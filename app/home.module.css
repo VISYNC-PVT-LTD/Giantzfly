@@ -590,13 +590,7 @@
   animation: heroRise 1s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-/* Accent line fills with a light-to-brand blue sweep. */
 .heroTitle .heroAccent {
-  background: linear-gradient(90deg, #cfe2f8 0%, #7fb0e6 55%, #4a8bd0 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  padding-bottom: 0.06em;
   animation-delay: 0.32s;
 }
 

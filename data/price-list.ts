@@ -1,5 +1,6 @@
 import type { Product, ProductCategory } from "@/types";
 import { exportMarketNames } from "./export-markets";
+import filledPrices from "./prices.json";
 
 /**
  * Per-kg price list supplied by the Giantzfly team (October 2026).
@@ -19,6 +20,8 @@ type Row = {
   /** Short product form shown in the grade column, e.g. "Slices". */
   form?: string;
   image?: string;
+  /** No product photo yet: fall back to the category image. */
+  noImage?: boolean;
   badge?: string;
   /** Major production area in India. */
   area: string;
@@ -57,7 +60,7 @@ const groups: Group[] = [
     idPrefix: "sa",
     form: "Sprouted flour",
     blurb: (name) =>
-      `${name} sprouted atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.`,
+      `${name}, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.`,
     tags: ["sprouted atta", "sprouted flour", "wholegrain"],
     packagingOptions: PACKS,
     rows: [
@@ -76,8 +79,8 @@ const groups: Group[] = [
     category: "dehydrated-fruits",
     idPrefix: "dfr",
     form: "Dehydrated",
-    blurb: (name, form) =>
-      `${name} (${form.toLowerCase()}), dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.`,
+    blurb: (name) =>
+      `${name}, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.`,
     tags: ["dehydrated fruit", "dried fruit"],
     packagingOptions: PACKS,
     rows: [
@@ -108,8 +111,8 @@ const groups: Group[] = [
       { name: "Strawberry Powder", price: 3600, area: "Mahabaleshwar, Maharashtra" },
       { name: "Chikoo Powder", price: 1100, area: "Dahanu & Gholvad, Maharashtra" },
       { name: "Alphonso Mango Powder", price: 2800, area: "Ratnagiri & Devgad, Maharashtra" },
-      { name: "Raw Banana Powder", price: 500, image: "/products/banana-powder.webp", area: "Jalgaon, Maharashtra" },
-      { name: "Ripe Banana Powder", price: 650, image: "/products/banana-powder.webp", area: "Jalgaon, Maharashtra" },
+      { name: "Raw Banana Powder", price: 500, area: "Jalgaon, Maharashtra" },
+      { name: "Ripe Banana Powder", price: 650, area: "Jalgaon, Maharashtra" },
       { name: "Orange Peel Powder", price: 150, area: "Nagpur, Maharashtra" },
       { name: "Black Jamun Powder", price: 3800, area: "Maharashtra & Gujarat" },
       { name: "Pink Guava Powder", price: 1400, area: "Uttar Pradesh & Maharashtra" },
@@ -134,8 +137,8 @@ const groups: Group[] = [
     category: "dehydrated-vegetables",
     idPrefix: "dv",
     form: "Dehydrated",
-    blurb: (name, form) =>
-      `${name} (${form.toLowerCase()}), dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.`,
+    blurb: (name) =>
+      `${name}, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.`,
     tags: ["dehydrated vegetable", "dried vegetable"],
     packagingOptions: PACKS,
     rows: [
@@ -169,9 +172,10 @@ const groups: Group[] = [
 export const priceListProducts: Product[] = groups.flatMap((group) =>
   group.rows.map((row, index) => {
     const form = row.form ?? group.form;
+    const slug = row.slug ?? slugify(row.name);
     return {
       id: row.id ?? `${group.idPrefix}-${String(index + (group.start ?? 1)).padStart(2, "0")}`,
-      slug: row.slug ?? slugify(row.name),
+      slug,
       name: row.name,
       category: group.category,
       origin: row.area,
@@ -186,9 +190,12 @@ export const priceListProducts: Product[] = groups.flatMap((group) =>
       tags: [row.name.toLowerCase(), ...group.tags],
       exportMarkets: exportMarketNames,
       featured: false,
-      image: row.image ?? `/assets/categories/${group.category}.png`,
+      ...(row.noImage
+        ? { image: row.image ?? `/assets/categories/${group.category}.png` }
+        : { image: row.image ?? `/products/${slug}-main.webp`, imageSecondary: `/products/${slug}.webp` }),
       badge: row.badge,
       pricePerUnit: kg(row.price),
+      form,
       valueAddition: "Private label and custom pack sizes",
     } as Product;
   }),
@@ -196,6 +203,8 @@ export const priceListProducts: Product[] = groups.flatMap((group) =>
 
 /** Prices for products that already existed in the catalogue. Keyed by slug. */
 export const existingPrices: Record<string, string> = {
+  // Filled from data/prices-to-fill.txt via: node scripts/apply-prices.mjs
+  ...Object.fromEntries(Object.entries(filledPrices as Record<string, number>).map(([slug, price]) => [slug, kg(price)])),
   "onion-powder": kg(950),
   "garlic-powder": kg(1800),
   "ginger-powder": kg(1000),

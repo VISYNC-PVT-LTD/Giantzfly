@@ -1,8 +1,9 @@
 "use client";
 
-import { Suspense, useState } from "react";
+import { Suspense, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useContactSettings } from "@/context/ContactSettingsContext";
+import { trackEvent } from "@/lib/analytics";
 import styles from "./EnquiryForm.module.css";
 
 const CATEGORIES = [
@@ -108,6 +109,7 @@ function PrefilledForm() {
 
 function FormBody({ product, request }: { product: string; request: string }) {
   const settings = useContactSettings();
+  const startedRef = useRef(false);
   const [step, setStep] = useState<1 | 2>(1);
   const [status, setStatus] = useState<Status>("idle");
   const [sendError, setSendError] = useState("");
@@ -165,8 +167,15 @@ function FormBody({ product, request }: { product: string; request: string }) {
         ? "We could not read your attachment. Remove it or choose it again, then retry."
         : "We could not send your enquiry. Check your connection and try again.");
     } finally {
+      if (sent) trackEvent("generate_lead", { form: "enquiry", request: requestType || "quote" });
       setStatus(sent ? "success" : "error");
     }
+  }
+
+  function onFirstFocus() {
+    if (startedRef.current) return;
+    startedRef.current = true;
+    trackEvent("begin_enquiry", { form: "enquiry" });
   }
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -190,7 +199,7 @@ function FormBody({ product, request }: { product: string; request: string }) {
   }
 
   return (
-    <form className={styles.card} onSubmit={handleSubmit}>
+    <form className={styles.card} onSubmit={handleSubmit} onFocus={onFirstFocus}>
       <div className={styles.stepHead}>
         <h3 className={styles.heading}>
           {step === 1 ? "Quick enquiry" : "Quotation details"}

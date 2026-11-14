@@ -1,14 +1,13 @@
 [
   {
     "id": "ws-01",
-    "name": "Turmeric Fingers",
     "slug": "turmeric-fingers",
+    "name": "Turmeric Fingers",
     "category": "whole-spices",
     "origin": "Sangli & Erode",
-    "productionArea": "Sangli & Erode",
-    "grade": "Premium export grade",
+    "grade": "MG1 grade",
     "shortDescription": "Turmeric Fingers from Sangli & Erode, graded, cleaned and packed for export buyers.",
-    "description": "Turmeric Fingers supplied from Sangli & Erode, sorted to premium export grade specification and checked for moisture and foreign matter. Value addition available: polished fingers, bulk and branded bags.",
+    "description": "Turmeric Fingers supplied from Sangli & Erode, sorted to MG1 grade specification and checked for moisture and foreign matter. Value addition available: polished fingers, bulk and branded bags.",
     "packagingOptions": [
       "25 kg PP bags",
       "50 kg jute bags",
@@ -16,31 +15,43 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["turmeric fingers", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Polished fingers, bulk and branded bags",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "turmeric fingers",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "Premium Grade",
     "image": "/products/turmeric-fingers-main.webp",
-    "imageSecondary": "/products/turmeric-fingers.webp"
+    "imageSecondary": "/products/turmeric-fingers.webp",
+    "productionArea": "Sangli & Erode",
+    "valueAddition": "Polished fingers, bulk and branded bags",
+    "badge": "Premium Grade",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-02",
-    "name": "Red Chilli (Whole)",
     "slug": "red-chilli-whole",
+    "name": "Red Chilli (Whole)",
     "category": "whole-spices",
     "origin": "Nandurbar & Guntur",
-    "productionArea": "Nandurbar & Guntur",
-    "grade": "Stemless / with stem",
+    "grade": "MG1 grade",
     "shortDescription": "Red Chilli (Whole) from Nandurbar & Guntur, graded, cleaned and packed for export buyers.",
-    "description": "Red Chilli (Whole) supplied from Nandurbar & Guntur, sorted to stemless / with stem specification and checked for moisture and foreign matter. Value addition available: colour-value sorted, export cartons.",
+    "description": "Red Chilli (Whole) supplied from Nandurbar & Guntur, sorted to MG1 grade specification and checked for moisture and foreign matter. Value addition available: colour-value sorted, export cartons.",
     "packagingOptions": [
       "25 kg PP bags",
       "50 kg jute bags",
@@ -48,61 +59,97 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["red chilli (whole)", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Colour-value sorted, export cartons",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "red chilli (whole)",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/red-chilli-whole-main.webp",
-    "imageSecondary": "/products/red-chilli-whole.webp"
+    "imageSecondary": "/products/red-chilli-whole.webp",
+    "productionArea": "Nandurbar & Guntur",
+    "valueAddition": "Colour-value sorted, export cartons",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-03",
-    "name": "Black Pepper",
     "slug": "black-pepper",
+    "name": "Black Pepper",
     "category": "whole-spices",
     "origin": "Wayanad & Karnataka",
-    "productionArea": "Wayanad & Karnataka",
     "grade": "MG1 grade",
     "shortDescription": "Black Pepper from Wayanad & Karnataka, graded, cleaned and packed for export buyers.",
     "description": "Black Pepper supplied from Wayanad & Karnataka, sorted to mg1 grade specification and checked for moisture and foreign matter. Value addition available: vacuum and bulk packing.",
+    "aboutParagraphs": [
+      "Premium Indian Black Pepper — Available Grades",
+      "Sourced from Wayanad (Kerala) and Karnataka, our black pepper is carefully cleaned, graded, and quality-checked to meet international export standards.",
+      "Grades Available: MG1, MG2, FAQ, TGSEB, TGEB, TEB, 500/550/600 GL, Light Pepper, Pinheads, and other custom grades. Available grades subject to season, stock, and buyer specifications.",
+      "Quality Parameters: Each batch is checked for moisture content, cleanliness, size, density, and overall purity to ensure consistency and export readiness.",
+      "ASTA Specification: Quality can also be supplied as per ASTA standards, which define international spice quality parameters such as cleanliness, moisture, and extraneous matter (ASTA is a quality specification, not a grade).",
+      "Packaging: Vacuum packs, bulk bags, or customized packaging options available as per buyer requirements.",
+      "Origin: India",
+      "MOQ: As per buyer requirement"
+    ],
     "packagingOptions": [
       "25 kg PP bags",
       "50 kg jute bags",
-      "Custom branded bags"
+      "Custom branded bags",
+      "Vacuum packs",
+      "Bulk bags",
+      "Customised packaging options"
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["black pepper", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Vacuum and bulk packing",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "black pepper",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "Premium Grade",
     "image": "/products/black-pepper-main.webp",
-    "imageSecondary": "/products/black-pepper.webp"
+    "imageSecondary": "/products/black-pepper.webp",
+    "productionArea": "Wayanad & Karnataka",
+    "valueAddition": "Vacuum and bulk packing",
+    "badge": "Premium Grade",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-04",
-    "name": "Green Cardamom",
     "slug": "green-cardamom",
+    "name": "Green Cardamom",
     "category": "whole-spices",
     "origin": "Idukki, Kerala",
-    "productionArea": "Idukki, Kerala",
-    "grade": "7 mm / 8 mm bold",
+    "grade": "MG1 grade",
     "shortDescription": "Green Cardamom from Idukki, Kerala, graded, cleaned and packed for export buyers.",
     "description": "Green Cardamom supplied from Idukki, Kerala, sorted to 7 mm / 8 mm bold specification and checked for moisture and foreign matter. Value addition available: bold sorted, aroma sealed packs.",
     "packagingOptions": [
@@ -112,29 +159,41 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["green cardamom", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Bold sorted, aroma sealed packs",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "green cardamom",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "Premium Grade",
     "image": "/products/green-cardamom-main.webp",
-    "imageSecondary": "/products/green-cardamom.webp"
+    "imageSecondary": "/products/green-cardamom.webp",
+    "productionArea": "Idukki, Kerala",
+    "valueAddition": "Bold sorted, aroma sealed packs",
+    "badge": "Premium Grade",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-05",
-    "name": "Coriander Seeds",
     "slug": "coriander-seeds",
+    "name": "Coriander Seeds",
     "category": "whole-spices",
     "origin": "Rajkot & Ramganj",
-    "productionArea": "Rajkot & Ramganj",
-    "grade": "Eagle grade",
+    "grade": "MG1 grade",
     "shortDescription": "Coriander Seeds from Rajkot & Ramganj, graded, cleaned and packed for export buyers.",
     "description": "Coriander Seeds supplied from Rajkot & Ramganj, sorted to eagle grade specification and checked for moisture and foreign matter. Value addition available: machine cleaned, split-free lots.",
     "packagingOptions": [
@@ -144,29 +203,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["coriander seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Machine cleaned, split-free lots",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "coriander seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/coriander-seeds-main.webp",
-    "imageSecondary": "/products/coriander-seeds.webp"
+    "imageSecondary": "/products/coriander-seeds.webp",
+    "productionArea": "Rajkot & Ramganj",
+    "valueAddition": "Machine cleaned, split-free lots",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-06",
-    "name": "Cumin Seeds",
     "slug": "cumin-seeds",
+    "name": "Cumin Seeds",
     "category": "whole-spices",
     "origin": "Unjha, Gujarat",
-    "productionArea": "Unjha, Gujarat",
-    "grade": "99% / 99.5% purity",
+    "grade": "MG1 grade",
     "shortDescription": "Cumin Seeds from Unjha, Gujarat, graded, cleaned and packed for export buyers.",
     "description": "Cumin Seeds supplied from Unjha, Gujarat, sorted to 99% / 99.5% purity specification and checked for moisture and foreign matter. Value addition available: steam sterilised option.",
     "packagingOptions": [
@@ -176,29 +246,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["cumin seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Steam sterilised option",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "cumin seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "to be filled",
     "image": "/products/cumin-seeds-main.webp",
-    "imageSecondary": "/products/cumin-seeds.webp"
+    "imageSecondary": "/products/cumin-seeds.webp",
+    "productionArea": "Unjha, Gujarat",
+    "valueAddition": "Steam sterilised option",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-07",
-    "name": "Ajwain (Carom Seeds)",
     "slug": "ajwain-carom-seeds",
+    "name": "Ajwain (Carom Seeds)",
     "category": "whole-spices",
     "origin": "Ramganj, Rajasthan",
-    "productionArea": "Ramganj, Rajasthan",
-    "grade": "Sortex clean",
+    "grade": "MG1 grade",
     "shortDescription": "Ajwain (Carom Seeds) from Ramganj, Rajasthan, graded, cleaned and packed for export buyers.",
     "description": "Ajwain (Carom Seeds) supplied from Ramganj, Rajasthan, sorted to sortex clean specification and checked for moisture and foreign matter. Value addition available: high thymol, retail packs.",
     "packagingOptions": [
@@ -208,29 +289,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["ajwain (carom seeds)", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "High thymol, retail packs",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "ajwain (carom seeds)",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/ajwain-carom-seeds-main.webp",
-    "imageSecondary": "/products/ajwain-carom-seeds.webp"
+    "imageSecondary": "/products/ajwain-carom-seeds.webp",
+    "productionArea": "Ramganj, Rajasthan",
+    "valueAddition": "High thymol, retail packs",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-08",
-    "name": "Mustard Seeds",
     "slug": "mustard-seeds",
+    "name": "Mustard Seeds",
     "category": "whole-spices",
     "origin": "Rajasthan & MP",
-    "productionArea": "Rajasthan & MP",
-    "grade": "Black / yellow",
+    "grade": "MG1 grade",
     "shortDescription": "Mustard Seeds from Rajasthan & MP, graded, cleaned and packed for export buyers.",
     "description": "Mustard Seeds supplied from Rajasthan & MP, sorted to black / yellow specification and checked for moisture and foreign matter. Value addition available: oil-content graded.",
     "packagingOptions": [
@@ -240,29 +332,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["mustard seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Oil-content graded",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "mustard seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/mustard-seeds-main.webp",
-    "imageSecondary": "/products/mustard-seeds.webp"
+    "imageSecondary": "/products/mustard-seeds.webp",
+    "productionArea": "Rajasthan & MP",
+    "valueAddition": "Oil-content graded",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-09",
-    "name": "Fennel Seeds",
     "slug": "fennel-seeds",
+    "name": "Fennel Seeds",
     "category": "whole-spices",
     "origin": "Mehsana, Gujarat",
-    "productionArea": "Mehsana, Gujarat",
-    "grade": "Europe grade",
+    "grade": "MG1 grade",
     "shortDescription": "Fennel Seeds from Mehsana, Gujarat, graded, cleaned and packed for export buyers.",
     "description": "Fennel Seeds supplied from Mehsana, Gujarat, sorted to europe grade specification and checked for moisture and foreign matter. Value addition available: green sorted, aroma retained.",
     "packagingOptions": [
@@ -272,29 +375,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["fennel seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Green sorted, aroma retained",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "fennel seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/fennel-seeds-main.webp",
-    "imageSecondary": "/products/fennel-seeds.webp"
+    "imageSecondary": "/products/fennel-seeds.webp",
+    "productionArea": "Mehsana, Gujarat",
+    "valueAddition": "Green sorted, aroma retained",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-10",
-    "name": "Fenugreek Seeds",
     "slug": "fenugreek-seeds",
+    "name": "Fenugreek Seeds",
     "category": "whole-spices",
     "origin": "Rajasthan",
-    "productionArea": "Rajasthan",
-    "grade": "Sortex clean",
+    "grade": "MG1 grade",
     "shortDescription": "Fenugreek Seeds from Rajasthan, graded, cleaned and packed for export buyers.",
     "description": "Fenugreek Seeds supplied from Rajasthan, sorted to sortex clean specification and checked for moisture and foreign matter. Value addition available: uniform yellow lots.",
     "packagingOptions": [
@@ -304,29 +418,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["fenugreek seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Uniform yellow lots",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "fenugreek seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/fenugreek-seeds-main.webp",
-    "imageSecondary": "/products/fenugreek-seeds.webp"
+    "imageSecondary": "/products/fenugreek-seeds.webp",
+    "productionArea": "Rajasthan",
+    "valueAddition": "Uniform yellow lots",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-11",
-    "name": "Cinnamon",
     "slug": "cinnamon",
+    "name": "Cinnamon",
     "category": "whole-spices",
     "origin": "Kerala & imports",
-    "productionArea": "Kerala & imports",
-    "grade": "Cassia / true cinnamon",
+    "grade": "MG1 grade",
     "shortDescription": "Cinnamon from Kerala & imports, graded, cleaned and packed for export buyers.",
     "description": "Cinnamon supplied from Kerala & imports, sorted to cassia / true cinnamon specification and checked for moisture and foreign matter. Value addition available: cut sizes and quills.",
     "packagingOptions": [
@@ -336,29 +461,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["cinnamon", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Cut sizes and quills",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "cinnamon",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/cinnamon-main.webp",
-    "imageSecondary": "/products/cinnamon.webp"
+    "imageSecondary": "/products/cinnamon.webp",
+    "productionArea": "Kerala & imports",
+    "valueAddition": "Cut sizes and quills",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-12",
-    "name": "Cloves",
     "slug": "cloves",
+    "name": "Cloves",
     "category": "whole-spices",
     "origin": "Kerala & Tamil Nadu",
-    "productionArea": "Kerala & Tamil Nadu",
-    "grade": "Handpicked",
+    "grade": "MG1 grade",
     "shortDescription": "Cloves from Kerala & Tamil Nadu, graded, cleaned and packed for export buyers.",
     "description": "Cloves supplied from Kerala & Tamil Nadu, sorted to handpicked specification and checked for moisture and foreign matter. Value addition available: whole bud, low headless.",
     "packagingOptions": [
@@ -368,29 +504,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["cloves", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Whole bud, low headless",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "cloves",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/cloves-main.webp",
-    "imageSecondary": "/products/cloves.webp"
+    "imageSecondary": "/products/cloves.webp",
+    "productionArea": "Kerala & Tamil Nadu",
+    "valueAddition": "Whole bud, low headless",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-13",
-    "name": "Nutmeg",
     "slug": "nutmeg",
+    "name": "Nutmeg",
     "category": "whole-spices",
     "origin": "Kerala",
-    "productionArea": "Kerala",
-    "grade": "Shelled / in-shell",
+    "grade": "MG1 grade",
     "shortDescription": "Nutmeg from Kerala, graded, cleaned and packed for export buyers.",
     "description": "Nutmeg supplied from Kerala, sorted to shelled / in-shell specification and checked for moisture and foreign matter. Value addition available: size graded counts.",
     "packagingOptions": [
@@ -400,29 +547,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["nutmeg", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Size graded counts",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "nutmeg",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/nutmeg-main.webp",
-    "imageSecondary": "/products/nutmeg.webp"
+    "imageSecondary": "/products/nutmeg.webp",
+    "productionArea": "Kerala",
+    "valueAddition": "Size graded counts",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-14",
-    "name": "Mace",
     "slug": "mace",
+    "name": "Mace",
     "category": "whole-spices",
     "origin": "Kerala",
-    "productionArea": "Kerala",
-    "grade": "Premium blades",
+    "grade": "MG1 grade",
     "shortDescription": "Mace from Kerala, graded, cleaned and packed for export buyers.",
     "description": "Mace supplied from Kerala, sorted to premium blades specification and checked for moisture and foreign matter. Value addition available: bright blades, aroma sealed.",
     "packagingOptions": [
@@ -432,29 +590,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["mace", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Bright blades, aroma sealed",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "mace",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/mace-main.webp",
-    "imageSecondary": "/products/mace.webp"
+    "imageSecondary": "/products/mace.webp",
+    "productionArea": "Kerala",
+    "valueAddition": "Bright blades, aroma sealed",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-15",
-    "name": "Bay Leaf (Tej Patta)",
     "slug": "bay-leaf",
+    "name": "Bay Leaf (Tej Patta)",
     "category": "whole-spices",
     "origin": "Uttarakhand",
-    "productionArea": "Uttarakhand",
-    "grade": "Hand sorted",
+    "grade": "MG1 grade",
     "shortDescription": "Bay Leaf (Tej Patta) from Uttarakhand, graded, cleaned and packed for export buyers.",
     "description": "Bay Leaf (Tej Patta) supplied from Uttarakhand, sorted to hand sorted specification and checked for moisture and foreign matter. Value addition available: whole leaf, low breakage.",
     "packagingOptions": [
@@ -464,29 +633,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["bay leaf (tej patta)", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Whole leaf, low breakage",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "bay leaf (tej patta)",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/bay-leaf-main.webp",
-    "imageSecondary": "/products/bay-leaf.webp"
+    "imageSecondary": "/products/bay-leaf.webp",
+    "productionArea": "Uttarakhand",
+    "valueAddition": "Whole leaf, low breakage",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-16",
-    "name": "Star Anise",
     "slug": "star-anise",
+    "name": "Star Anise",
     "category": "whole-spices",
     "origin": "Imports & Northeast",
-    "productionArea": "Imports & Northeast",
-    "grade": "Whole flower",
+    "grade": "MG1 grade",
     "shortDescription": "Star Anise from Imports & Northeast, graded, cleaned and packed for export buyers.",
     "description": "Star Anise supplied from Imports & Northeast, sorted to whole flower specification and checked for moisture and foreign matter. Value addition available: star intact, aroma sealed.",
     "packagingOptions": [
@@ -496,29 +676,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["star anise", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Star intact, aroma sealed",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "star anise",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/star-anise-main.webp",
-    "imageSecondary": "/products/star-anise.webp"
+    "imageSecondary": "/products/star-anise.webp",
+    "productionArea": "Imports & Northeast",
+    "valueAddition": "Star intact, aroma sealed",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-17",
-    "name": "Dry Ginger",
     "slug": "dry-ginger",
+    "name": "Dry Ginger",
     "category": "whole-spices",
     "origin": "Kerala & Maharashtra",
-    "productionArea": "Kerala & Maharashtra",
-    "grade": "Bleached / unbleached",
+    "grade": "MG1 grade",
     "shortDescription": "Dry Ginger from Kerala & Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Dry Ginger supplied from Kerala & Maharashtra, sorted to bleached / unbleached specification and checked for moisture and foreign matter. Value addition available: whole and split.",
     "packagingOptions": [
@@ -528,29 +719,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["dry ginger", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Whole and split",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "dry ginger",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/dry-ginger-main.webp",
-    "imageSecondary": "/products/dry-ginger.webp"
+    "imageSecondary": "/products/dry-ginger.webp",
+    "productionArea": "Kerala & Maharashtra",
+    "valueAddition": "Whole and split",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-18",
-    "name": "Curry Leaves (Dried)",
     "slug": "curry-leaves-dried",
+    "name": "Curry Leaves (Dried)",
     "category": "whole-spices",
     "origin": "Maharashtra",
-    "productionArea": "Maharashtra",
-    "grade": "Shade dried",
+    "grade": "MG1 grade",
     "shortDescription": "Curry Leaves (Dried) from Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Curry Leaves (Dried) supplied from Maharashtra, sorted to shade dried specification and checked for moisture and foreign matter. Value addition available: colour retained, food-grade drying.",
     "packagingOptions": [
@@ -560,29 +762,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["curry leaves (dried)", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Colour retained, food-grade drying",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "curry leaves (dried)",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/curry-leaves-dried-main.webp",
-    "imageSecondary": "/products/curry-leaves-dried.webp"
+    "imageSecondary": "/products/curry-leaves-dried.webp",
+    "productionArea": "Maharashtra",
+    "valueAddition": "Colour retained, food-grade drying",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ws-19",
-    "name": "Poppy Seeds",
     "slug": "poppy-seeds",
+    "name": "Poppy Seeds",
     "category": "whole-spices",
     "origin": "Import & domestic",
-    "productionArea": "Import & domestic",
-    "grade": "White / cream",
+    "grade": "MG1 grade",
     "shortDescription": "Poppy Seeds from Import & domestic, graded, cleaned and packed for export buyers.",
     "description": "Poppy Seeds supplied from Import & domestic, sorted to white / cream specification and checked for moisture and foreign matter. Value addition available: cleaned and sieved.",
     "packagingOptions": [
@@ -592,29 +805,40 @@
     ],
     "moq": "2",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["poppy seeds", "whole spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Cleaned and sieved",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "poppy seeds",
+      "whole spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/poppy-seeds-main.webp",
-    "imageSecondary": "/products/poppy-seeds.webp"
+    "imageSecondary": "/products/poppy-seeds.webp",
+    "productionArea": "Import & domestic",
+    "valueAddition": "Cleaned and sieved",
+    "moqOptions": [
+      "2 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ps-01",
-    "name": "Turmeric Powder",
     "slug": "turmeric-powder",
+    "name": "Turmeric Powder",
     "category": "powder-spices",
     "origin": "Sangli, Maharashtra",
-    "productionArea": "Sangli, Maharashtra",
-    "grade": "2% - 5% curcumin",
+    "grade": "MG1 grade",
     "shortDescription": "Turmeric Powder from Sangli, Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Turmeric Powder supplied from Sangli, Maharashtra, sorted to 2% - 5% curcumin specification and checked for moisture and foreign matter. Value addition available: colour-value tested, mesh controlled.",
     "packagingOptions": [
@@ -624,29 +848,41 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["turmeric powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Colour-value tested, mesh controlled",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "turmeric powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "High Demand",
     "image": "/products/turmeric-powder-main.webp",
-    "imageSecondary": "/products/turmeric-powder.webp"
+    "imageSecondary": "/products/turmeric-powder.webp",
+    "productionArea": "Sangli, Maharashtra",
+    "valueAddition": "Colour-value tested, mesh controlled",
+    "badge": "High Demand",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ps-02",
-    "name": "Red Chilli Powder",
     "slug": "red-chilli-powder",
+    "name": "Red Chilli Powder",
     "category": "powder-spices",
     "origin": "Nandurbar, Maharashtra",
-    "productionArea": "Nandurbar, Maharashtra",
-    "grade": "ASTA colour graded",
+    "grade": "MG1 grade",
     "shortDescription": "Red Chilli Powder from Nandurbar, Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Red Chilli Powder supplied from Nandurbar, Maharashtra, sorted to asta colour graded specification and checked for moisture and foreign matter. Value addition available: pungency graded, retail and bulk.",
     "packagingOptions": [
@@ -656,29 +892,40 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["red chilli powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Pungency graded, retail and bulk",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "red chilli powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "to be filled",
     "image": "/products/red-chilli-powder-main.webp",
-    "imageSecondary": "/products/red-chilli-powder.webp"
+    "imageSecondary": "/products/red-chilli-powder.webp",
+    "productionArea": "Nandurbar, Maharashtra",
+    "valueAddition": "Pungency graded, retail and bulk",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ps-03",
-    "name": "Coriander Powder",
     "slug": "coriander-powder",
+    "name": "Coriander Powder",
     "category": "powder-spices",
     "origin": "Gujarat & Rajasthan",
-    "productionArea": "Gujarat & Rajasthan",
-    "grade": "60 - 80 mesh",
+    "grade": "MG1 grade",
     "shortDescription": "Coriander Powder from Gujarat & Rajasthan, graded, cleaned and packed for export buyers.",
     "description": "Coriander Powder supplied from Gujarat & Rajasthan, sorted to 60 - 80 mesh specification and checked for moisture and foreign matter. Value addition available: aroma retained cold grinding.",
     "packagingOptions": [
@@ -688,29 +935,40 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["coriander powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Aroma retained cold grinding",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "coriander powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/coriander-powder-main.webp",
-    "imageSecondary": "/products/coriander-powder.webp"
+    "imageSecondary": "/products/coriander-powder.webp",
+    "productionArea": "Gujarat & Rajasthan",
+    "valueAddition": "Aroma retained cold grinding",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ps-04",
-    "name": "Cumin Powder",
     "slug": "cumin-powder",
+    "name": "Cumin Powder",
     "category": "powder-spices",
     "origin": "Unjha, Gujarat",
-    "productionArea": "Unjha, Gujarat",
-    "grade": "60 - 80 mesh",
+    "grade": "MG1 grade",
     "shortDescription": "Cumin Powder from Unjha, Gujarat, graded, cleaned and packed for export buyers.",
     "description": "Cumin Powder supplied from Unjha, Gujarat, sorted to 60 - 80 mesh specification and checked for moisture and foreign matter. Value addition available: low ash, steam sterilised option.",
     "packagingOptions": [
@@ -720,29 +978,40 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["cumin powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Low ash, steam sterilised option",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "cumin powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/cumin-powder-main.webp",
-    "imageSecondary": "/products/cumin-powder.webp"
+    "imageSecondary": "/products/cumin-powder.webp",
+    "productionArea": "Unjha, Gujarat",
+    "valueAddition": "Low ash, steam sterilised option",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "ps-05",
-    "name": "Garlic Powder",
     "slug": "garlic-powder",
+    "name": "Garlic Powder",
     "category": "powder-spices",
     "origin": "Maharashtra & MP",
-    "productionArea": "Maharashtra & MP",
-    "grade": "Dehydrated",
+    "grade": "MG1 grade",
     "shortDescription": "Garlic Powder from Maharashtra & MP, graded, cleaned and packed for export buyers.",
     "description": "Garlic Powder supplied from Maharashtra & MP, sorted to dehydrated specification and checked for moisture and foreign matter. Value addition available: granules, flakes and powder.",
     "packagingOptions": [
@@ -752,29 +1021,41 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["garlic powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Granules, flakes and powder",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "garlic powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/garlic-powder-main.webp",
-    "imageSecondary": "/products/garlic-powder.webp"
+    "imageSecondary": "/products/garlic-powder.webp",
+    "productionArea": "Maharashtra & MP",
+    "valueAddition": "Granules, flakes and powder",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ],
+    "pricePerUnit": "₹1,800 / kg"
   },
   {
     "id": "ps-06",
-    "name": "Onion Powder",
     "slug": "onion-powder",
+    "name": "Onion Powder",
     "category": "powder-spices",
     "origin": "Nashik, Maharashtra",
-    "productionArea": "Nashik, Maharashtra",
-    "grade": "Dehydrated white / pink",
+    "grade": "MG1 grade",
     "shortDescription": "Onion Powder from Nashik, Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Onion Powder supplied from Nashik, Maharashtra, sorted to dehydrated white / pink specification and checked for moisture and foreign matter. Value addition available: kibbled, minced and powder.",
     "packagingOptions": [
@@ -784,29 +1065,41 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["onion powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Kibbled, minced and powder",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "onion powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/onion-powder-main.webp",
-    "imageSecondary": "/products/onion-powder.webp"
+    "imageSecondary": "/products/onion-powder.webp",
+    "productionArea": "Nashik, Maharashtra",
+    "valueAddition": "Kibbled, minced and powder",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ],
+    "pricePerUnit": "₹950 / kg"
   },
   {
     "id": "ps-07",
-    "name": "Ginger Powder",
     "slug": "ginger-powder",
+    "name": "Ginger Powder",
     "category": "powder-spices",
     "origin": "Kerala & Maharashtra",
-    "productionArea": "Kerala & Maharashtra",
-    "grade": "Food grade",
+    "grade": "MG1 grade",
     "shortDescription": "Ginger Powder from Kerala & Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Ginger Powder supplied from Kerala & Maharashtra, sorted to food grade specification and checked for moisture and foreign matter. Value addition available: high oleoresin lots.",
     "packagingOptions": [
@@ -816,29 +1109,41 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["ginger powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "High oleoresin lots",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "ginger powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/ginger-powder-main.webp",
-    "imageSecondary": "/products/ginger-powder.webp"
+    "imageSecondary": "/products/ginger-powder.webp",
+    "productionArea": "Kerala & Maharashtra",
+    "valueAddition": "High oleoresin lots",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ],
+    "pricePerUnit": "₹1,000 / kg"
   },
   {
     "id": "ps-08",
-    "name": "Black Pepper Powder",
     "slug": "black-pepper-powder",
+    "name": "Black Pepper Powder",
     "category": "powder-spices",
     "origin": "Kerala",
-    "productionArea": "Kerala",
-    "grade": "Table / bulk grade",
+    "grade": "MG1 grade",
     "shortDescription": "Black Pepper Powder from Kerala, graded, cleaned and packed for export buyers.",
     "description": "Black Pepper Powder supplied from Kerala, sorted to table / bulk grade specification and checked for moisture and foreign matter. Value addition available: fresh ground, aroma sealed.",
     "packagingOptions": [
@@ -848,29 +1153,83 @@
     ],
     "moq": "1",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Spices Board"],
-    "tags": ["black pepper powder", "powder spices"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Fresh ground, aroma sealed",
+    "certifications": [
+      "FSSAI",
+      "Spices Board"
+    ],
+    "tags": [
+      "black pepper powder",
+      "powder spices"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/black-pepper-powder-main.webp",
-    "imageSecondary": "/products/black-pepper-powder.webp"
+    "imageSecondary": "/products/black-pepper-powder.webp",
+    "productionArea": "Kerala",
+    "valueAddition": "Fresh ground, aroma sealed",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
+  },
+  {
+    "id": "ps-09",
+    "slug": "moringa-powder",
+    "name": "Moringa Powder",
+    "category": "powder-spices",
+    "origin": "Tamil Nadu & Andhra Pradesh",
+    "grade": "MG1 grade",
+    "shortDescription": "Moringa Powder from Tamil Nadu & Andhra Pradesh, graded, cleaned and packed for export buyers.",
+    "description": "Moringa (drumstick leaf) Powder supplied from Tamil Nadu & Andhra Pradesh, sorted to moisture ≤ 8% export/food grade specification and lab tested for pesticide residue, heavy metals and microbial load. Value addition available: shade-dried, micro-fine milled, moisture-controlled.",
+    "packagingOptions": [
+      "1 kg / 5 kg poly packs",
+      "25 kg laminated bags",
+      "Custom retail packs"
+    ],
+    "moq": "1",
+    "moqUnit": "MT",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "moringa powder",
+      "powder spices",
+      "nutritional powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": true,
+    "image": "/products/moringa-powder.webp",
+    "productionArea": "Tamil Nadu & Andhra Pradesh",
+    "valueAddition": "Shade-dried, micro-fine milled, moisture-controlled",
+    "badge": "High Demand",
+    "moqOptions": [
+      "1 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-01",
-    "name": "Onion",
     "slug": "onion",
+    "name": "Onion",
     "category": "vegetables",
     "origin": "Nashik & Lasalgaon",
-    "productionArea": "Nashik & Lasalgaon",
-    "grade": "45 - 65 mm",
+    "grade": "MG1 grade",
     "shortDescription": "Onion from Nashik & Lasalgaon, graded, cleaned and packed for export buyers.",
     "description": "Onion supplied from Nashik & Lasalgaon, sorted to 45 - 65 mm specification and checked for moisture and foreign matter. Value addition available: red, pink and white bulbs.",
     "packagingOptions": [
@@ -880,29 +1239,41 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["onion", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Red, pink and white bulbs",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "onion",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "High Volume",
     "image": "/products/onion-main.webp",
-    "imageSecondary": "/products/onion.webp"
+    "imageSecondary": "/products/onion.webp",
+    "productionArea": "Nashik & Lasalgaon",
+    "valueAddition": "Red, pink and white bulbs",
+    "badge": "High Volume",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-02",
-    "name": "Garlic",
     "slug": "garlic",
+    "name": "Garlic",
     "category": "vegetables",
     "origin": "Nashik & Pune belt",
-    "productionArea": "Nashik & Pune belt",
-    "grade": "35 - 55 mm",
+    "grade": "MG1 grade",
     "shortDescription": "Garlic from Nashik & Pune belt, graded, cleaned and packed for export buyers.",
     "description": "Garlic supplied from Nashik & Pune belt, sorted to 35 - 55 mm specification and checked for moisture and foreign matter. Value addition available: single and multi clove.",
     "packagingOptions": [
@@ -912,29 +1283,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["garlic", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Single and multi clove",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "garlic",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/garlic-main.webp",
-    "imageSecondary": "/products/garlic.webp"
+    "imageSecondary": "/products/garlic.webp",
+    "productionArea": "Nashik & Pune belt",
+    "valueAddition": "Single and multi clove",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-03",
-    "name": "Ginger",
     "slug": "ginger",
+    "name": "Ginger",
     "category": "vegetables",
     "origin": "Satara & Kerala",
-    "productionArea": "Satara & Kerala",
-    "grade": "Fresh rhizome",
+    "grade": "MG1 grade",
     "shortDescription": "Ginger from Satara & Kerala, graded, cleaned and packed for export buyers.",
     "description": "Ginger supplied from Satara & Kerala, sorted to fresh rhizome specification and checked for moisture and foreign matter. Value addition available: washed and unwashed lots.",
     "packagingOptions": [
@@ -944,29 +1326,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["ginger", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Washed and unwashed lots",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "ginger",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/ginger-main.webp",
-    "imageSecondary": "/products/ginger.webp"
+    "imageSecondary": "/products/ginger.webp",
+    "productionArea": "Satara & Kerala",
+    "valueAddition": "Washed and unwashed lots",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-04",
-    "name": "Fresh Coconut",
     "slug": "fresh-coconut",
+    "name": "Fresh Coconut",
     "category": "vegetables",
     "origin": "Konkan coast",
-    "productionArea": "Konkan coast",
-    "grade": "Semi-husked",
+    "grade": "MG1 grade",
     "shortDescription": "Fresh Coconut from Konkan coast, graded, cleaned and packed for export buyers.",
     "description": "Fresh Coconut supplied from Konkan coast, sorted to semi-husked specification and checked for moisture and foreign matter. Value addition available: semi and fully husked options.",
     "packagingOptions": [
@@ -976,29 +1369,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["fresh coconut", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Semi and fully husked options",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "fresh coconut",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "to be filled",
     "image": "/products/fresh-coconut-main.webp",
-    "imageSecondary": "/products/fresh-coconut.webp"
+    "imageSecondary": "/products/fresh-coconut.webp",
+    "productionArea": "Konkan coast",
+    "valueAddition": "Semi and fully husked options",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-05",
-    "name": "Pumpkin",
     "slug": "pumpkin",
+    "name": "Pumpkin",
     "category": "vegetables",
     "origin": "Maharashtra",
-    "productionArea": "Maharashtra",
-    "grade": "Field fresh",
+    "grade": "MG1 grade",
     "shortDescription": "Pumpkin from Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Pumpkin supplied from Maharashtra, sorted to field fresh specification and checked for moisture and foreign matter. Value addition available: whole fruit, ventilated cartons.",
     "packagingOptions": [
@@ -1008,29 +1412,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["pumpkin", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Whole fruit, ventilated cartons",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "pumpkin",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/pumpkin-main.webp",
-    "imageSecondary": "/products/pumpkin.webp"
+    "imageSecondary": "/products/pumpkin.webp",
+    "productionArea": "Maharashtra",
+    "valueAddition": "Whole fruit, ventilated cartons",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-06",
-    "name": "Suran (Elephant Foot Yam)",
     "slug": "suran-elephant-foot-yam",
+    "name": "Suran (Elephant Foot Yam)",
     "category": "vegetables",
     "origin": "Maharashtra & Gujarat",
-    "productionArea": "Maharashtra & Gujarat",
-    "grade": "Grade A",
+    "grade": "MG1 grade",
     "shortDescription": "Suran (Elephant Foot Yam) from Maharashtra & Gujarat, graded, cleaned and packed for export buyers.",
     "description": "Suran (Elephant Foot Yam) supplied from Maharashtra & Gujarat, sorted to grade a specification and checked for moisture and foreign matter. Value addition available: whole and cut, mesh bags.",
     "packagingOptions": [
@@ -1040,29 +1455,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["suran (elephant foot yam)", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Whole and cut, mesh bags",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "suran (elephant foot yam)",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/suran-elephant-foot-yam-main.webp",
-    "imageSecondary": "/products/suran-elephant-foot-yam.webp"
+    "imageSecondary": "/products/suran-elephant-foot-yam.webp",
+    "productionArea": "Maharashtra & Gujarat",
+    "valueAddition": "Whole and cut, mesh bags",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "vg-07",
-    "name": "Fresh Turmeric",
     "slug": "fresh-turmeric",
+    "name": "Fresh Turmeric",
     "category": "vegetables",
     "origin": "Sangli, Maharashtra",
-    "productionArea": "Sangli, Maharashtra",
-    "grade": "Fresh rhizome",
+    "grade": "MG1 grade",
     "shortDescription": "Fresh Turmeric from Sangli, Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Fresh Turmeric supplied from Sangli, Maharashtra, sorted to fresh rhizome specification and checked for moisture and foreign matter. Value addition available: cold-chain ready packing.",
     "packagingOptions": [
@@ -1072,29 +1498,40 @@
     ],
     "moq": "5",
     "moqUnit": "MT",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI", "Phytosanitary"],
-    "tags": ["fresh turmeric", "vegetables"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 0,
-    "valueAddition": "Cold-chain ready packing",
+    "certifications": [
+      "FSSAI",
+      "Phytosanitary"
+    ],
+    "tags": [
+      "fresh turmeric",
+      "vegetables"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/fresh-turmeric-main.webp",
-    "imageSecondary": "/products/fresh-turmeric.webp"
+    "imageSecondary": "/products/fresh-turmeric.webp",
+    "productionArea": "Sangli, Maharashtra",
+    "valueAddition": "Cold-chain ready packing",
+    "moqOptions": [
+      "5 MT",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "df-01",
-    "name": "Cashew Nuts (Kaju)",
     "slug": "cashew-nuts",
+    "name": "Cashew Nuts (Kaju)",
     "category": "dry-fruits",
     "origin": "Sindhudurg, Ratnagiri, Raigad",
-    "productionArea": "Sindhudurg, Ratnagiri, Raigad",
-    "grade": "W180 / W210 / W240 / W320",
+    "grade": "MG1 grade",
     "shortDescription": "Cashew Nuts (Kaju) from Sindhudurg, Ratnagiri, Raigad, graded, cleaned and packed for export buyers.",
     "description": "Cashew Nuts (Kaju) supplied from Sindhudurg, Ratnagiri, Raigad, sorted to w180 / w210 / w240 / w320 specification and checked for moisture and foreign matter. Value addition available: roasted, salted, flavoured, vacuum packed.",
     "packagingOptions": [
@@ -1104,29 +1541,41 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["cashew nuts (kaju)", "dry fruits"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 5,
-    "valueAddition": "Roasted, salted, flavoured, vacuum packed",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "cashew nuts (kaju)",
+      "dry fruits"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "Best Seller",
     "image": "/products/cashew-nuts-main.webp",
-    "imageSecondary": "/products/cashew-nuts.webp"
+    "imageSecondary": "/products/cashew-nuts.webp",
+    "productionArea": "Sindhudurg, Ratnagiri, Raigad",
+    "valueAddition": "Roasted, salted, flavoured, vacuum packed",
+    "badge": "Best Seller",
+    "exportPotential": 5,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "df-02",
-    "name": "Raisins (Kishmish)",
     "slug": "raisins",
+    "name": "Raisins (Kishmish)",
     "category": "dry-fruits",
     "origin": "Nashik, Sangli",
-    "productionArea": "Nashik, Sangli",
-    "grade": "Golden / black / seedless",
+    "grade": "MG1 grade",
     "shortDescription": "Raisins (Kishmish) from Nashik, Sangli, graded, cleaned and packed for export buyers.",
     "description": "Raisins (Kishmish) supplied from Nashik, Sangli, sorted to golden / black / seedless specification and checked for moisture and foreign matter. Value addition available: golden, black and seedless premium grades.",
     "packagingOptions": [
@@ -1136,29 +1585,41 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["raisins (kishmish)", "dry fruits"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 5,
-    "valueAddition": "Golden, black and seedless premium grades",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "raisins (kishmish)",
+      "dry fruits"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "High Demand",
     "image": "/products/raisins-main.webp",
-    "imageSecondary": "/products/raisins.webp"
+    "imageSecondary": "/products/raisins.webp",
+    "productionArea": "Nashik, Sangli",
+    "valueAddition": "Golden, black and seedless premium grades",
+    "badge": "High Demand",
+    "exportPotential": 5,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "df-03",
-    "name": "Dry Coconut (Copra)",
     "slug": "dry-coconut-copra",
+    "name": "Dry Coconut (Copra)",
     "category": "dry-fruits",
     "origin": "Ratnagiri, Sindhudurg, Raigad",
-    "productionArea": "Ratnagiri, Sindhudurg, Raigad",
-    "grade": "Ball / cup copra",
+    "grade": "MG1 grade",
     "shortDescription": "Dry Coconut (Copra) from Ratnagiri, Sindhudurg, Raigad, graded, cleaned and packed for export buyers.",
     "description": "Dry Coconut (Copra) supplied from Ratnagiri, Sindhudurg, Raigad, sorted to ball / cup copra specification and checked for moisture and foreign matter. Value addition available: chips, powder and shredded coconut.",
     "packagingOptions": [
@@ -1168,29 +1629,40 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["dry coconut (copra)", "dry fruits"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 4,
-    "valueAddition": "Chips, powder and shredded coconut",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "dry coconut (copra)",
+      "dry fruits"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/dry-coconut-copra-main.webp",
-    "imageSecondary": "/products/dry-coconut-copra.webp"
+    "imageSecondary": "/products/dry-coconut-copra.webp",
+    "productionArea": "Ratnagiri, Sindhudurg, Raigad",
+    "valueAddition": "Chips, powder and shredded coconut",
+    "exportPotential": 4,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "df-04",
-    "name": "Dried Kokum",
     "slug": "dried-kokum",
+    "name": "Dried Kokum",
     "category": "dry-fruits",
     "origin": "Konkan region",
-    "productionArea": "Konkan region",
-    "grade": "Sun dried rind",
+    "grade": "MG1 grade",
     "shortDescription": "Dried Kokum from Konkan region, graded, cleaned and packed for export buyers.",
     "description": "Dried Kokum supplied from Konkan region, sorted to sun dried rind specification and checked for moisture and foreign matter. Value addition available: beverage mix and culinary ingredient.",
     "packagingOptions": [
@@ -1200,29 +1672,40 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["dried kokum", "dry fruits"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 4,
-    "valueAddition": "Beverage mix and culinary ingredient",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "dried kokum",
+      "dry fruits"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/dried-kokum-main.webp",
-    "imageSecondary": "/products/dried-kokum.webp"
+    "imageSecondary": "/products/dried-kokum.webp",
+    "productionArea": "Konkan region",
+    "valueAddition": "Beverage mix and culinary ingredient",
+    "exportPotential": 4,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "df-05",
-    "name": "Dried Figs (Anjeer)",
     "slug": "dried-figs",
+    "name": "Dried Figs (Anjeer)",
     "category": "dry-fruits",
     "origin": "Solapur, sourced from Karnataka",
-    "productionArea": "Solapur, sourced from Karnataka",
-    "grade": "Premium grade",
+    "grade": "MG1 grade",
     "shortDescription": "Dried Figs (Anjeer) from Solapur, sourced from Karnataka, graded, cleaned and packed for export buyers.",
     "description": "Dried Figs (Anjeer) supplied from Solapur, sourced from Karnataka, sorted to premium grade specification and checked for moisture and foreign matter. Value addition available: premium gift packs.",
     "packagingOptions": [
@@ -1232,29 +1715,40 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["dried figs (anjeer)", "dry fruits"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 3,
-    "valueAddition": "Premium gift packs",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "dried figs (anjeer)",
+      "dry fruits"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "to be filled",
     "image": "/products/dried-figs-main.webp",
-    "imageSecondary": "/products/dried-figs.webp"
+    "imageSecondary": "/products/dried-figs.webp",
+    "productionArea": "Solapur, sourced from Karnataka",
+    "valueAddition": "Premium gift packs",
+    "exportPotential": 3,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "mk-01",
-    "name": "Makhana (Fox Nuts)",
     "slug": "makhana-fox-nuts",
+    "name": "Makhana (Fox Nuts)",
     "category": "makhana",
     "origin": "Bihar origin, processed in Maharashtra",
-    "productionArea": "Bihar origin, processed in Maharashtra",
-    "grade": "4 sutta / 5 sutta / 6 sutta",
+    "grade": "MG1 grade",
     "shortDescription": "Makhana (Fox Nuts) from Bihar origin, processed in Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Makhana (Fox Nuts) supplied from Bihar origin, processed in Maharashtra, sorted to 4 sutta / 5 sutta / 6 sutta specification and checked for moisture and foreign matter. Value addition available: suta graded, moisture controlled.",
     "packagingOptions": [
@@ -1264,29 +1758,41 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["makhana (fox nuts)", "makhana"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 5,
-    "valueAddition": "Suta graded, moisture controlled",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "makhana (fox nuts)",
+      "makhana"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": true,
-    "badge": "Best Seller",
     "image": "/products/flavoured-roasted-makhana-main.webp",
-    "imageSecondary": "/products/flavoured-roasted-makhana.webp"
+    "imageSecondary": "/products/flavoured-roasted-makhana.webp",
+    "productionArea": "Bihar origin, processed in Maharashtra",
+    "valueAddition": "Suta graded, moisture controlled",
+    "badge": "Best Seller",
+    "exportPotential": 5,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
   },
   {
     "id": "mk-02",
-    "name": "Flavoured Roasted Makhana",
     "slug": "flavoured-roasted-makhana",
+    "name": "Flavoured Roasted Makhana",
     "category": "makhana",
     "origin": "Processed in Maharashtra",
-    "productionArea": "Processed in Maharashtra",
-    "grade": "Ready-to-eat",
+    "grade": "MG1 grade",
     "shortDescription": "Flavoured Roasted Makhana from Processed in Maharashtra, graded, cleaned and packed for export buyers.",
     "description": "Flavoured Roasted Makhana supplied from Processed in Maharashtra, sorted to ready-to-eat specification and checked for moisture and foreign matter. Value addition available: peri peri, cheese, himalayan salt and masala.",
     "packagingOptions": [
@@ -1296,19 +1802,1805 @@
     ],
     "moq": "500",
     "moqUnit": "kg",
-    "quantityAvailable": "to be filled",
-    "pricePerUnit": "to be filled",
-    "hsCode": "to be filled",
-    "shelfLife": "to be filled",
-    "leadTime": "to be filled",
-    "certifications": ["FSSAI"],
-    "tags": ["flavoured roasted makhana", "makhana"],
-    "exportMarkets": ["USA", "UK", "Germany", "UAE", "Netherlands"],
-    "exportPotential": 5,
-    "valueAddition": "Peri peri, cheese, himalayan salt and masala",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "flavoured roasted makhana",
+      "makhana"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
     "featured": false,
-    "badge": "to be filled",
     "image": "/products/flavoured-roasted-makhana-main.webp",
-    "imageSecondary": "/products/flavoured-roasted-makhana.webp"
+    "imageSecondary": "/products/flavoured-roasted-makhana.webp",
+    "productionArea": "Processed in Maharashtra",
+    "valueAddition": "Peri peri, cheese, himalayan salt and masala",
+    "exportPotential": 5,
+    "moqOptions": [
+      "500 kg",
+      "500 Kg (negotiable based on product, grade and destination)"
+    ]
+  },
+  {
+    "id": "sa-01",
+    "slug": "sprouted-jowar-atta",
+    "name": "Sprouted Jowar Atta",
+    "category": "sprouted-atta",
+    "origin": "Solapur & Ahmednagar, Maharashtra",
+    "productionArea": "Solapur & Ahmednagar, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Jowar Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Jowar Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted jowar atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-jowar-atta-main.webp",
+    "imageSecondary": "/products/sprouted-jowar-atta.webp",
+    "pricePerUnit": "₹420 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-02",
+    "slug": "sprouted-ragi-atta",
+    "name": "Sprouted Ragi Atta",
+    "category": "sprouted-atta",
+    "origin": "Karnataka & Nashik, Maharashtra",
+    "productionArea": "Karnataka & Nashik, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Ragi Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Ragi Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted ragi atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-ragi-atta-main.webp",
+    "imageSecondary": "/products/sprouted-ragi-atta.webp",
+    "pricePerUnit": "₹460 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-03",
+    "slug": "sprouted-rajgira-atta",
+    "name": "Sprouted Rajgira Atta",
+    "category": "sprouted-atta",
+    "origin": "Gujarat & Rajasthan",
+    "productionArea": "Gujarat & Rajasthan",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Rajgira Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Rajgira Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted rajgira atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-rajgira-atta-main.webp",
+    "imageSecondary": "/products/sprouted-rajgira-atta.webp",
+    "pricePerUnit": "₹540 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-04",
+    "slug": "sprouted-bajra-atta",
+    "name": "Sprouted Bajra Atta",
+    "category": "sprouted-atta",
+    "origin": "Rajasthan & Maharashtra",
+    "productionArea": "Rajasthan & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Bajra Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Bajra Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted bajra atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-bajra-atta-main.webp",
+    "imageSecondary": "/products/sprouted-bajra-atta.webp",
+    "pricePerUnit": "₹380 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-05",
+    "slug": "sprouted-wheat-atta",
+    "name": "Sprouted Wheat Atta",
+    "category": "sprouted-atta",
+    "origin": "Madhya Pradesh & Punjab",
+    "productionArea": "Madhya Pradesh & Punjab",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Wheat Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Wheat Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted wheat atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-wheat-atta-main.webp",
+    "imageSecondary": "/products/sprouted-wheat-atta.webp",
+    "pricePerUnit": "₹220 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-06",
+    "slug": "sprouted-chickpea-atta",
+    "name": "Sprouted Chickpea Atta",
+    "category": "sprouted-atta",
+    "origin": "Madhya Pradesh & Maharashtra",
+    "productionArea": "Madhya Pradesh & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Chickpea Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Chickpea Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted chickpea atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-chickpea-atta-main.webp",
+    "imageSecondary": "/products/sprouted-chickpea-atta.webp",
+    "pricePerUnit": "₹510 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-07",
+    "slug": "sprouted-moong-atta",
+    "name": "Sprouted Moong Atta",
+    "category": "sprouted-atta",
+    "origin": "Rajasthan & Maharashtra",
+    "productionArea": "Rajasthan & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Moong Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Moong Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted moong atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-moong-atta-main.webp",
+    "imageSecondary": "/products/sprouted-moong-atta.webp",
+    "pricePerUnit": "₹510 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-08",
+    "slug": "sprouted-masoor-atta",
+    "name": "Sprouted Masoor Atta",
+    "category": "sprouted-atta",
+    "origin": "Madhya Pradesh & Uttar Pradesh",
+    "productionArea": "Madhya Pradesh & Uttar Pradesh",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Masoor Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Masoor Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted masoor atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-masoor-atta-main.webp",
+    "imageSecondary": "/products/sprouted-masoor-atta.webp",
+    "pricePerUnit": "₹440 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "sa-09",
+    "slug": "sprouted-matki-atta",
+    "name": "Sprouted Matki Atta",
+    "category": "sprouted-atta",
+    "origin": "Rajasthan & Maharashtra",
+    "productionArea": "Rajasthan & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Sprouted Matki Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "description": "Sprouted Matki Atta, milled from sprouted grain for a softer taste and easier digestion. Supplied by weight in food-grade packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "sprouted matki atta",
+      "sprouted atta",
+      "sprouted flour",
+      "wholegrain"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/sprouted-matki-atta-main.webp",
+    "imageSecondary": "/products/sprouted-matki-atta.webp",
+    "pricePerUnit": "₹510 / kg",
+    "form": "Sprouted flour",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-01",
+    "slug": "orange-slices",
+    "name": "Orange Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Nagpur, Maharashtra",
+    "productionArea": "Nagpur, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Orange Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Orange Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "orange slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/orange-slices-main.webp",
+    "imageSecondary": "/products/orange-slices.webp",
+    "pricePerUnit": "₹1,380 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-02",
+    "slug": "apple-slices",
+    "name": "Apple Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Himachal Pradesh & Kashmir",
+    "productionArea": "Himachal Pradesh & Kashmir",
+    "grade": "Export grade",
+    "shortDescription": "Apple Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Apple Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "apple slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/apple-slices-main.webp",
+    "imageSecondary": "/products/apple-slices.webp",
+    "pricePerUnit": "₹2,250 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-03",
+    "slug": "pineapple-slices",
+    "name": "Pineapple Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Kerala & North East India",
+    "productionArea": "Kerala & North East India",
+    "grade": "Export grade",
+    "shortDescription": "Pineapple Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Pineapple Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "pineapple slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/pineapple-slices-main.webp",
+    "imageSecondary": "/products/pineapple-slices.webp",
+    "pricePerUnit": "₹2,400 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-04",
+    "slug": "alphonso-mango-slices",
+    "name": "Alphonso Mango Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Ratnagiri & Devgad, Maharashtra",
+    "productionArea": "Ratnagiri & Devgad, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Alphonso Mango Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Alphonso Mango Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "alphonso mango slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/alphonso-mango-slices-main.webp",
+    "imageSecondary": "/products/alphonso-mango-slices.webp",
+    "pricePerUnit": "₹2,800 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-05",
+    "slug": "strawberry-slices",
+    "name": "Strawberry Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Mahabaleshwar, Maharashtra",
+    "productionArea": "Mahabaleshwar, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Strawberry Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Strawberry Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "strawberry slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/strawberry-slices-main.webp",
+    "imageSecondary": "/products/strawberry-slices.webp",
+    "pricePerUnit": "₹3,600 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-06",
+    "slug": "golden-kiwi-slices",
+    "name": "Golden Kiwi Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Imported fruit, processed in India",
+    "productionArea": "Imported fruit, processed in India",
+    "grade": "Export grade",
+    "shortDescription": "Golden Kiwi Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Golden Kiwi Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "golden kiwi slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/golden-kiwi-slices-main.webp",
+    "imageSecondary": "/products/golden-kiwi-slices.webp",
+    "pricePerUnit": "₹2,250 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-07",
+    "slug": "chikoo-slices",
+    "name": "Chikoo Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Dahanu & Gholvad, Maharashtra",
+    "productionArea": "Dahanu & Gholvad, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Chikoo Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Chikoo Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "chikoo slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/chikoo-slices-main.webp",
+    "imageSecondary": "/products/chikoo-slices.webp",
+    "pricePerUnit": "₹1,100 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-08",
+    "slug": "red-dragon-slices",
+    "name": "Red Dragon Slices",
+    "category": "dehydrated-fruits",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Red Dragon Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Red Dragon Slices, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "red dragon slices",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/red-dragon-slices-main.webp",
+    "imageSecondary": "/products/red-dragon-slices.webp",
+    "pricePerUnit": "₹1,800 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-09",
+    "slug": "blueberry-whole",
+    "name": "Blueberry Whole",
+    "category": "dehydrated-fruits",
+    "origin": "Imported fruit, processed in India",
+    "productionArea": "Imported fruit, processed in India",
+    "grade": "Export grade",
+    "shortDescription": "Blueberry Whole, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Blueberry Whole, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "blueberry whole",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/blueberry-whole-main.webp",
+    "imageSecondary": "/products/blueberry-whole.webp",
+    "pricePerUnit": "₹3,200 / kg",
+    "form": "Whole",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dfr-10",
+    "slug": "black-jamun",
+    "name": "Black Jamun",
+    "category": "dehydrated-fruits",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Black Jamun, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "description": "Black Jamun, dehydrated to keep colour and flavour. Used for snacking, breakfast mixes, tea blends and bakery.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "black jamun",
+      "dehydrated fruit",
+      "dried fruit"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/black-jamun-main.webp",
+    "imageSecondary": "/products/black-jamun.webp",
+    "pricePerUnit": "₹3,800 / kg",
+    "form": "Whole",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-01",
+    "slug": "raw-mango-powder-amchur",
+    "name": "Raw Mango Powder (Amchur)",
+    "category": "fruit-powders",
+    "origin": "Uttar Pradesh & Madhya Pradesh",
+    "productionArea": "Uttar Pradesh & Madhya Pradesh",
+    "grade": "Export grade",
+    "shortDescription": "Raw Mango Powder (Amchur), spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Raw Mango Powder (Amchur), spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "raw mango powder (amchur)",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/assets/categories/fruit-powders.png",
+    "pricePerUnit": "₹800 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-02",
+    "slug": "blueberry-powder",
+    "name": "Blueberry Powder",
+    "category": "fruit-powders",
+    "origin": "Imported fruit, processed in India",
+    "productionArea": "Imported fruit, processed in India",
+    "grade": "Export grade",
+    "shortDescription": "Blueberry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Blueberry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "blueberry powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/blueberry-powder-main.webp",
+    "imageSecondary": "/products/blueberry-powder.webp",
+    "pricePerUnit": "₹3,200 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-03",
+    "slug": "acai-berry-powder",
+    "name": "Acai Berry Powder",
+    "category": "fruit-powders",
+    "origin": "Imported fruit, processed in India",
+    "productionArea": "Imported fruit, processed in India",
+    "grade": "Export grade",
+    "shortDescription": "Acai Berry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Acai Berry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "acai berry powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/acai-berry-powder-main.webp",
+    "imageSecondary": "/products/acai-berry-powder.webp",
+    "pricePerUnit": "₹15,000 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-04",
+    "slug": "strawberry-powder",
+    "name": "Strawberry Powder",
+    "category": "fruit-powders",
+    "origin": "Mahabaleshwar, Maharashtra",
+    "productionArea": "Mahabaleshwar, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Strawberry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Strawberry Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "strawberry powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/strawberry-powder-main.webp",
+    "imageSecondary": "/products/strawberry-powder.webp",
+    "pricePerUnit": "₹3,600 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-05",
+    "slug": "chikoo-powder",
+    "name": "Chikoo Powder",
+    "category": "fruit-powders",
+    "origin": "Dahanu & Gholvad, Maharashtra",
+    "productionArea": "Dahanu & Gholvad, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Chikoo Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Chikoo Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "chikoo powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/chikoo-powder-main.webp",
+    "imageSecondary": "/products/chikoo-powder.webp",
+    "pricePerUnit": "₹1,100 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-06",
+    "slug": "alphonso-mango-powder",
+    "name": "Alphonso Mango Powder",
+    "category": "fruit-powders",
+    "origin": "Ratnagiri & Devgad, Maharashtra",
+    "productionArea": "Ratnagiri & Devgad, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Alphonso Mango Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Alphonso Mango Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "alphonso mango powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/alphonso-mango-powder-main.webp",
+    "imageSecondary": "/products/alphonso-mango-powder.webp",
+    "pricePerUnit": "₹2,800 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-07",
+    "slug": "raw-banana-powder",
+    "name": "Raw Banana Powder",
+    "category": "fruit-powders",
+    "origin": "Jalgaon, Maharashtra",
+    "productionArea": "Jalgaon, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Raw Banana Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Raw Banana Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "raw banana powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/raw-banana-powder-main.webp",
+    "imageSecondary": "/products/raw-banana-powder.webp",
+    "pricePerUnit": "₹500 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-08",
+    "slug": "ripe-banana-powder",
+    "name": "Ripe Banana Powder",
+    "category": "fruit-powders",
+    "origin": "Jalgaon, Maharashtra",
+    "productionArea": "Jalgaon, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Ripe Banana Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Ripe Banana Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "ripe banana powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/ripe-banana-powder-main.webp",
+    "imageSecondary": "/products/ripe-banana-powder.webp",
+    "pricePerUnit": "₹650 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-09",
+    "slug": "orange-peel-powder",
+    "name": "Orange Peel Powder",
+    "category": "fruit-powders",
+    "origin": "Nagpur, Maharashtra",
+    "productionArea": "Nagpur, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Orange Peel Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Orange Peel Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "orange peel powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/orange-peel-powder-main.webp",
+    "imageSecondary": "/products/orange-peel-powder.webp",
+    "pricePerUnit": "₹150 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-10",
+    "slug": "black-jamun-powder",
+    "name": "Black Jamun Powder",
+    "category": "fruit-powders",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Black Jamun Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Black Jamun Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "black jamun powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/black-jamun-powder-main.webp",
+    "imageSecondary": "/products/black-jamun-powder.webp",
+    "pricePerUnit": "₹3,800 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-11",
+    "slug": "pink-guava-powder",
+    "name": "Pink Guava Powder",
+    "category": "fruit-powders",
+    "origin": "Uttar Pradesh & Maharashtra",
+    "productionArea": "Uttar Pradesh & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Pink Guava Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Pink Guava Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "pink guava powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/pink-guava-powder-main.webp",
+    "imageSecondary": "/products/pink-guava-powder.webp",
+    "pricePerUnit": "₹1,400 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "fp-12",
+    "slug": "red-dragon-powder",
+    "name": "Red Dragon Powder",
+    "category": "fruit-powders",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Red Dragon Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "description": "Red Dragon Powder, spray or shade dried and finely milled. Suited to beverages, supplements, baby food, bakery and flavouring.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "red dragon powder",
+      "fruit powder",
+      "natural powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/red-dragon-powder-main.webp",
+    "imageSecondary": "/products/red-dragon-powder.webp",
+    "pricePerUnit": "₹1,800 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "ps-12",
+    "slug": "tomato-powder",
+    "name": "Tomato Powder",
+    "category": "powder-spices",
+    "origin": "Nashik & Narayangaon, Maharashtra",
+    "productionArea": "Nashik & Narayangaon, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Tomato Powder, dehydrated and finely milled. Suited to seasoning blends, soups, sauces and ready meals.",
+    "description": "Tomato Powder, dehydrated and finely milled. Suited to seasoning blends, soups, sauces and ready meals.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "tomato powder",
+      "vegetable powder",
+      "dehydrated powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/tomato-powder-main.webp",
+    "imageSecondary": "/products/tomato-powder.webp",
+    "pricePerUnit": "₹1,200 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "ps-13",
+    "slug": "green-chilli-powder",
+    "name": "Green Chilli Powder",
+    "category": "powder-spices",
+    "origin": "Maharashtra & Andhra Pradesh",
+    "productionArea": "Maharashtra & Andhra Pradesh",
+    "grade": "Export grade",
+    "shortDescription": "Green Chilli Powder, dehydrated and finely milled. Suited to seasoning blends, soups, sauces and ready meals.",
+    "description": "Green Chilli Powder, dehydrated and finely milled. Suited to seasoning blends, soups, sauces and ready meals.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "green chilli powder",
+      "vegetable powder",
+      "dehydrated powder"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/green-chilli-powder-main.webp",
+    "imageSecondary": "/products/green-chilli-powder.webp",
+    "pricePerUnit": "₹1,800 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-01",
+    "slug": "karela-slices",
+    "name": "Karela Slices",
+    "category": "dehydrated-vegetables",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Karela Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Karela Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "karela slices",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/karela-slices-main.webp",
+    "imageSecondary": "/products/karela-slices.webp",
+    "pricePerUnit": "₹1,400 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-02",
+    "slug": "bhindi-cuts",
+    "name": "Bhindi Cuts",
+    "category": "dehydrated-vegetables",
+    "origin": "Gujarat & Maharashtra",
+    "productionArea": "Gujarat & Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Bhindi Cuts, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Bhindi Cuts, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "bhindi cuts",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/bhindi-cuts-main.webp",
+    "imageSecondary": "/products/bhindi-cuts.webp",
+    "pricePerUnit": "₹1,200 / kg",
+    "form": "Cuts",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-03",
+    "slug": "amla-shreds",
+    "name": "Amla Shreds",
+    "category": "dehydrated-vegetables",
+    "origin": "Pratapgarh, Uttar Pradesh",
+    "productionArea": "Pratapgarh, Uttar Pradesh",
+    "grade": "Export grade",
+    "shortDescription": "Amla Shreds, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Amla Shreds, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "amla shreds",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/amla-shreds-main.webp",
+    "imageSecondary": "/products/amla-shreds.webp",
+    "pricePerUnit": "₹900 / kg",
+    "form": "Shreds",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-04",
+    "slug": "lemon-slices",
+    "name": "Lemon Slices",
+    "category": "dehydrated-vegetables",
+    "origin": "Ahmednagar & Akola, Maharashtra",
+    "productionArea": "Ahmednagar & Akola, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Lemon Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Lemon Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "lemon slices",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/lemon-slices-main.webp",
+    "imageSecondary": "/products/lemon-slices.webp",
+    "pricePerUnit": "₹1,400 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-05",
+    "slug": "tomato-slices",
+    "name": "Tomato Slices",
+    "category": "dehydrated-vegetables",
+    "origin": "Nashik & Narayangaon, Maharashtra",
+    "productionArea": "Nashik & Narayangaon, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Tomato Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Tomato Slices, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "tomato slices",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/tomato-slices-main.webp",
+    "imageSecondary": "/products/tomato-slices.webp",
+    "pricePerUnit": "₹1,200 / kg",
+    "form": "Slices",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "dv-06",
+    "slug": "cherry-tomato-cuts",
+    "name": "Cherry Tomato Cuts",
+    "category": "dehydrated-vegetables",
+    "origin": "Pune & Nashik, Maharashtra",
+    "productionArea": "Pune & Nashik, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Cherry Tomato Cuts, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Cherry Tomato Cuts, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "cherry tomato cuts",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/cherry-tomato-cuts-main.webp",
+    "imageSecondary": "/products/cherry-tomato-cuts.webp",
+    "pricePerUnit": "₹1,800 / kg",
+    "form": "Cuts",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "ps-11",
+    "slug": "beetroot-powder",
+    "name": "Beetroot Powder",
+    "category": "dehydrated-vegetables",
+    "origin": "Pune & Nashik, Maharashtra",
+    "productionArea": "Pune & Nashik, Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Beetroot Powder, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "description": "Beetroot Powder, dehydrated for long shelf life and quick rehydration. Used in snacks, instant meals, pickles and teas.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "beetroot powder",
+      "dehydrated vegetable",
+      "dried vegetable"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/beetroot-powder-main.webp",
+    "imageSecondary": "/products/beetroot-powder.webp",
+    "pricePerUnit": "₹1,400 / kg",
+    "form": "Fine powder",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "mk-03",
+    "slug": "roasted-edamame",
+    "name": "Roasted Edamame",
+    "category": "makhana",
+    "origin": "Processed in Maharashtra",
+    "productionArea": "Processed in Maharashtra",
+    "grade": "Export grade",
+    "shortDescription": "Roasted Edamame, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "description": "Roasted Edamame, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "roasted edamame",
+      "snack",
+      "ready to eat"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/roasted-edamame-main.webp",
+    "imageSecondary": "/products/roasted-edamame.webp",
+    "badge": "Snack",
+    "pricePerUnit": "₹1,000 / kg",
+    "form": "Ready to eat",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "mk-04",
+    "slug": "crispy-red-dragon-chips",
+    "name": "Crispy Red Dragon Chips",
+    "category": "makhana",
+    "origin": "Maharashtra & Gujarat",
+    "productionArea": "Maharashtra & Gujarat",
+    "grade": "Export grade",
+    "shortDescription": "Crispy Red Dragon Chips, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "description": "Crispy Red Dragon Chips, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "crispy red dragon chips",
+      "snack",
+      "ready to eat"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/crispy-red-dragon-chips-main.webp",
+    "imageSecondary": "/products/crispy-red-dragon-chips.webp",
+    "badge": "Snack",
+    "pricePerUnit": "₹2,100 / kg",
+    "form": "Ready to eat",
+    "valueAddition": "Private label and custom pack sizes"
+  },
+  {
+    "id": "mk-05",
+    "slug": "crispy-pineapple-chips",
+    "name": "Crispy Pineapple Chips",
+    "category": "makhana",
+    "origin": "Kerala & North East India",
+    "productionArea": "Kerala & North East India",
+    "grade": "Export grade",
+    "shortDescription": "Crispy Pineapple Chips, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "description": "Crispy Pineapple Chips, a ready-to-eat snack line for retail, gifting and private label packs.",
+    "packagingOptions": [
+      "50 g minimum pack",
+      "Retail and bulk pack sizes",
+      "Custom branded packs"
+    ],
+    "moq": "2",
+    "moqUnit": "kg",
+    "certifications": [
+      "FSSAI"
+    ],
+    "tags": [
+      "crispy pineapple chips",
+      "snack",
+      "ready to eat"
+    ],
+    "exportMarkets": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Oman",
+      "Singapore",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "featured": false,
+    "image": "/products/crispy-pineapple-chips-main.webp",
+    "imageSecondary": "/products/crispy-pineapple-chips.webp",
+    "badge": "Snack",
+    "pricePerUnit": "₹3,000 / kg",
+    "form": "Ready to eat",
+    "valueAddition": "Private label and custom pack sizes"
   }
 ]

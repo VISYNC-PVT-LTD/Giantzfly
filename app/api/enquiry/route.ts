@@ -138,7 +138,7 @@ function buildEmailHtml(f: {
   return `<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /></head>
-<body style="margin:0;padding:0;background:#f7f6f2;font-family:Montserrat, sans-serif;">
+<body style="margin:0;padding:0;background:#f7f6f2;font-family:'Lateral Standard', sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#f7f6f2;padding:40px 16px;">
     <tr><td align="center">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.07);">

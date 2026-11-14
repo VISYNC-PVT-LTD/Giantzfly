@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+
 import { QuoteCartProvider } from "@/context/QuoteCartContext";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -7,6 +8,7 @@ import { ContactSettingsProvider } from "@/context/ContactSettingsContext";
 import { getProducts } from "@/lib/catalog";
 import { getSiteSettings } from "@/lib/settings";
 import JsonLd from "@/components/seo/JsonLd";
+import Analytics from "@/components/analytics/Analytics";
 import { company, SITE_URL } from "@/data/company";
 
 export const revalidate = 60;
@@ -14,11 +16,11 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Indian Spices, Makhana & Dry Fruits Exporter | Giantzfly Exim LLP",
+    default: "Indian Spices, Sprouted Atta, Dehydrated Fruits & Makhana Exporter | Giantzfly Exim LLP",
     template: "%s | Giantzfly Exim LLP",
   },
   description:
-    "Giantzfly Exim LLP exports Indian spices, makhana and dry fruits to B2B buyers. FSSAI Central Licence, Spices Board registered, private label, EXW / FOB / CIF quotations.",
+    "Giantzfly Exim LLP exports Indian spices, sprouted atta, dehydrated fruits and vegetables, fruit powders and makhana to B2B buyers. FSSAI Central Licence, Spices Board registered, private label, EXW / FOB / CIF quotations.",
   openGraph: {
     type: "website",
     siteName: "Giantzfly Exim LLP",
@@ -57,6 +59,7 @@ export default async function RootLayout({
     <html lang="en" className="antialiased">
       <body className="antialiased">
         <JsonLd data={organization} />
+        <Analytics />
         <ContactSettingsProvider settings={settings}>
           <QuoteCartProvider>
             <Navbar products={products} />

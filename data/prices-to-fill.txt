@@ -1,0 +1,52 @@
+# Giantzfly price sheet. Fill the number after the last | (INR per kg, digits only, e.g. 420).
+# Leave blank = shows "Price on request". Lines starting with # are ignored.
+# Then run:  node scripts/apply-prices.mjs   (writes data/prices.json)  and  npm run sanity:sync -- --write
+
+## WHOLE SPICES
+turmeric-fingers | Turmeric Fingers | 
+red-chilli-whole | Red Chilli (Whole) | 
+black-pepper | Black Pepper | 
+green-cardamom | Green Cardamom | 
+coriander-seeds | Coriander Seeds | 
+cumin-seeds | Cumin Seeds | 
+ajwain-carom-seeds | Ajwain (Carom Seeds) | 
+mustard-seeds | Mustard Seeds | 
+fennel-seeds | Fennel Seeds | 
+fenugreek-seeds | Fenugreek Seeds | 
+cinnamon | Cinnamon | 
+cloves | Cloves | 
+nutmeg | Nutmeg | 
+mace | Mace | 
+bay-leaf | Bay Leaf (Tej Patta) | 
+star-anise | Star Anise | 
+dry-ginger | Dry Ginger | 
+curry-leaves-dried | Curry Leaves (Dried) | 
+poppy-seeds | Poppy Seeds | 
+
+## POWDER SPICES
+turmeric-powder | Turmeric Powder | 
+red-chilli-powder | Red Chilli Powder | 
+coriander-powder | Coriander Powder | 
+cumin-powder | Cumin Powder | 
+black-pepper-powder | Black Pepper Powder | 
+moringa-powder | Moringa Powder | 
+
+## FRESH VEGETABLES
+onion | Onion | 
+garlic | Garlic | 
+ginger | Ginger | 
+fresh-coconut | Fresh Coconut | 
+pumpkin | Pumpkin | 
+suran-elephant-foot-yam | Suran (Elephant Foot Yam) | 
+fresh-turmeric | Fresh Turmeric | 
+
+## DRY FRUITS
+cashew-nuts | Cashew Nuts (Kaju) | 
+raisins | Raisins (Kishmish) | 
+dry-coconut-copra | Dry Coconut (Copra) | 
+dried-kokum | Dried Kokum | 
+dried-figs | Dried Figs (Anjeer) | 
+
+## MAKHANA
+makhana-fox-nuts | Makhana (Fox Nuts) | 
+flavoured-roasted-makhana | Flavoured Roasted Makhana | 

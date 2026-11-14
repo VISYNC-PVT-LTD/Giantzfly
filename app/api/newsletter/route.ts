@@ -93,7 +93,7 @@ function buildEmailHtml(
   return `<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /></head>
-<body style="margin:0;padding:0;background:#f7f6f2;font-family:Montserrat, sans-serif;">
+<body style="margin:0;padding:0;background:#f7f6f2;font-family:'Lateral Standard', sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#f7f6f2;padding:40px 16px;">
     <tr><td align="center">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.07);">
@@ -108,7 +108,7 @@ function buildEmailHtml(
           <td style="padding:40px 40px 32px;">
             <p style="margin:0 0 8px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#006494;font-weight:700;">Welcome aboard</p>
             <h2 style="margin:0 0 20px;font-size:22px;color:#0f2341;font-weight:700;">Thank you, ${firstName}.</h2>
-            <p style="margin:0 0 16px;font-size:15px;color:#4a4845;line-height:1.7;">You are now connected with Giantzfly — a B2B export company supplying Indian spices, makhana, and dry fruits to importers, distributors, and sourcing teams worldwide.</p>
+            <p style="margin:0 0 16px;font-size:15px;color:#4a4845;line-height:1.7;">You are now connected with Giantzfly — a B2B export company supplying Indian spices, sprouted atta, dehydrated fruits and vegetables, fruit powders and makhana to importers, distributors, and sourcing teams worldwide.</p>
             <p style="margin:0 0 28px;font-size:15px;color:#4a4845;line-height:1.7;">We share trade updates, new catalog additions, origin sourcing notes, and market availability — no retail noise, only trade-relevant information.</p>
             ${detailsBlock}
             <hr style="border:none;border-top:1px solid #e8e5e0;margin:0 0 28px;" />
@@ -116,7 +116,7 @@ function buildEmailHtml(
             <table cellpadding="0" cellspacing="0" width="100%">
               <tr><td style="padding:10px 0;border-bottom:1px solid #f0ede8;">
                 <span style="font-size:14px;color:#0f2341;font-weight:600;">Catalog Updates</span>
-                <span style="display:block;font-size:13px;color:#7a7974;margin-top:2px;">New SKUs, grades, and seasonal availability across spices, makhana, and dry fruits.</span>
+                <span style="display:block;font-size:13px;color:#7a7974;margin-top:2px;">New SKUs, grades, and seasonal availability across spices, sprouted atta, dehydrated produce, makhana, and dry fruits.</span>
               </td></tr>
               <tr><td style="padding:10px 0;border-bottom:1px solid #f0ede8;">
                 <span style="font-size:14px;color:#0f2341;font-weight:600;">Origin &amp; Harvest Notes</span>

@@ -191,6 +191,48 @@ const product = defineType({
       validation: (rule) => rule.integer().min(1).max(5),
     }),
     defineField({
+      name: "form",
+      title: "Form / cut",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "cropSeason",
+      title: "Crop Season",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "moistureLimit",
+      title: "Moisture Limit",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "purity",
+      title: "Purity",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "sizeCount",
+      title: "Size / Count",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "monthlyCapacity",
+      title: "Monthly Supply Capacity",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
+      name: "containerLoading",
+      title: "Container Loading",
+      type: "string",
+      group: "trade",
+    }),
+    defineField({
       name: "valueAddition",
       title: "Value Addition",
       type: "string",

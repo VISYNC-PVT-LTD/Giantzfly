@@ -57,7 +57,7 @@ export default function CategoryStrip() {
                 <span className={styles.cardBody}>
                   <small className={styles.index}>0{index + 1}</small>
                   <strong>{category.name}</strong>
-                  <em>{notes[category.slug]}</em>
+                  <span className={styles.sub}>{notes[category.slug]}</span>
                   <span className={styles.count}>{count} lines</span>
                 </span>
               </Link>

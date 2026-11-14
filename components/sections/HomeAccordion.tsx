@@ -5,7 +5,7 @@ import styles from "./HomeAccordion.module.css";
 
 const ABOUT_INTRO = [
   "Giantzfly Exim LLP is an India-based export, import, sourcing and supply company focused on connecting quality Indian products with markets across the globe.",
-  "Our core export lines are Indian spices, makhana and dry fruits, supplied to buyer specification with private-label packaging and EXW, FOB or CIF quotations. Fresh produce, dehydrated products, personal care and packaging are additional sourcing capabilities offered on request.",
+  "Our core export lines are Indian spices, sprouted atta, dehydrated fruits and vegetables, fruit powders and makhana, supplied to buyer specification with private-label packaging and EXW, FOB or CIF quotations. Fresh produce, dehydrated products, personal care and packaging are additional sourcing capabilities offered on request.",
   "Our approach combines reliable sourcing, quality control, responsible packaging, competitive pricing and efficient supply-chain coordination to create dependable solutions for international buyers.",
   "We believe international trade is not simply about moving products from one country to another. It is about building trust, consistency and long-term business relationships.",
 ];
@@ -75,7 +75,7 @@ export default function HomeAccordion() {
 
   function onTabKey(e: KeyboardEvent<HTMLButtonElement>, i: number) {
     const last = ABOUT_SUBSECTIONS.length - 1;
-    const next = e.key === "ArrowRight" ? (i === last ? 0 : i + 1) : e.key === "ArrowLeft" ? (i === 0 ? last : i - 1) : -1;
+    const next = e.key === "ArrowRight" || e.key === "ArrowDown" ? (i === last ? 0 : i + 1) : e.key === "ArrowLeft" || e.key === "ArrowUp" ? (i === 0 ? last : i - 1) : -1;
     if (next < 0) return;
     e.preventDefault();
     setOpenSub(ABOUT_SUBSECTIONS[next].id);
@@ -86,7 +86,7 @@ export default function HomeAccordion() {
     <>
       {/* ---------------- 1. About Us ---------------- */}
       <section className={styles.section} aria-labelledby="about-us-heading">
-        <div className="container-fluid">
+        <div className={`container-fluid ${styles.inner}`}>
           <div className={styles.head}>
             <span className={styles.eyebrow}>About Us</span>
             <h2 id="about-us-heading" className={styles.heading}>
@@ -122,43 +122,51 @@ export default function HomeAccordion() {
             })}
           </div>
 
-          <div
-            key={active.id}
-            role="tabpanel"
-            id={`${active.id}-panel`}
-            aria-labelledby={`${active.id}-tab`}
-            className={styles.panel}
-          >
-            {active.paragraphs.length > 0 && (
-              <div className={styles.copyCols}>
-                {active.paragraphs.map((p, i) => (
-                  <p
-                    key={p}
-                    className={`${styles.subCopy} ${active.id === "business-approach" && i === 0 ? styles.tagline : ""}`}
-                  >
-                    {p}
-                  </p>
-                ))}
-              </div>
-            )}
-
-            {active.categories && (
-              <div className={styles.categoryGrid}>
-                {active.categories.map((c) => (
-                  <div key={c.title} className={styles.category}>
-                    <h4 className={styles.categoryTitle}>{c.title}</h4>
-                    {"lead" in c && c.lead && <p className={styles.categoryNote}>{c.lead}</p>}
-                    <p className={styles.categoryIntro}>{c.intro}</p>
-                    <ul className={styles.itemList}>
-                      {c.items.map((item) => (
-                        <li key={item}>{item}</li>
+          {/* All panels share one grid cell, so the box keeps the tallest
+              panel's height and switching tabs never moves the page. */}
+          <div className={styles.panelStack}>
+            {ABOUT_SUBSECTIONS.map((sub) => {
+              const isActive = active.id === sub.id;
+              return (
+                <div
+                  key={sub.id}
+                  role="tabpanel"
+                  id={`${sub.id}-panel`}
+                  aria-labelledby={`${sub.id}-tab`}
+                  aria-hidden={!isActive}
+                  inert={!isActive}
+                  className={`${styles.panel} ${isActive ? styles.panelActive : ""}`}
+                >
+                  {sub.id === "who-we-are" && (
+                    <div className={styles.lineList}>
+                      {sub.paragraphs.map((p) => (
+                        <p key={p} className={`${styles.lineRow} ${styles.copyRow}`}>
+                          {p}
+                        </p>
                       ))}
-                    </ul>
-                    <p className={styles.categoryNote}>{c.note}</p>
-                  </div>
-                ))}
-              </div>
-            )}
+                    </div>
+                  )}
+
+                  {sub.id === "business-approach" && (
+                    <div className={styles.approach}>
+                      <p className={styles.tagline}>{sub.paragraphs[0]}</p>
+                      <p className={styles.subCopy}>{sub.paragraphs[1]}</p>
+                    </div>
+                  )}
+
+                  {sub.categories && (
+                    <dl className={styles.lineList}>
+                      {sub.categories.map((c) => (
+                        <div key={c.title} className={styles.lineRow}>
+                          <dt className={styles.lineTitle}>{c.title}</dt>
+                          <dd className={styles.lineItems}>{c.items.join(", ")}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

@@ -10,6 +10,12 @@ interface Review {
   rating: number;
   text: string;
   date?: string;
+  verified?: boolean;
+  product?: string;
+  orderSize?: string;
+  packaging?: string;
+  scope?: string;
+  result?: string;
 }
 
 const STAR = "★";
@@ -95,8 +101,32 @@ export default async function Reviews() {
 
                 <blockquote className={styles.quote}>{r.text}</blockquote>
 
+                {[
+                  ["Product", r.product],
+                  ["Order", r.orderSize],
+                  ["Packaging", r.packaging],
+                  ["Scope", r.scope],
+                  ["Result", r.result],
+                ].some(([, v]) => v) && (
+                  <ul className={styles.meta} style={{ listStyle: "none", padding: 0, margin: "0 0 12px" }}>
+                    {[
+                      ["Product", r.product],
+                      ["Order", r.orderSize],
+                      ["Packaging", r.packaging],
+                      ["Scope", r.scope],
+                      ["Result", r.result],
+                    ]
+                      .filter(([, v]) => v)
+                      .map(([k, v]) => (
+                        <li key={k}>
+                          {k}: {v}
+                        </li>
+                      ))}
+                  </ul>
+                )}
+
                 <p className={styles.footer}>
-                  <strong>Verified Buyer</strong>
+                  <strong>{r.verified ? "Verified buyer" : "Buyer feedback"}</strong>
                   {r.date &&
                     ` · ${new Date(r.date).toLocaleDateString("en-GB", {
                       month: "short",

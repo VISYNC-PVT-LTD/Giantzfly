@@ -3,6 +3,35 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@font-face {
+  font-family: "Lateral Condensed";
+  src: url("/font/Lateral-CondensedRegular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lateral Condensed";
+  src: url("/font/Lateral-CondensedBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lateral Standard";
+  src: url("/font/Lateral-StandardRegular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lateral Standard";
+  src: url("/font/Lateral-StandardBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
   --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
@@ -77,22 +106,10 @@
   --on-dark-muted: rgb(255 255 255 / 0.7);
   --on-dark-soft: rgb(255 255 255 / 0.48);
 
-  /*
-   * Typography follows the supplied brand reference: Lateral Condensed Bold
-   * for headlines, Lateral Standard for supporting copy, and Lateral Expanded
-   * for callouts. The licensed font files were not included in the workspace,
-   * so the stack keeps the intended width and weight character until those
-   * files are supplied. The legacy variable name remains as a compatibility
-   * alias for older components.
-   */
-  --font-lateral-condensed:
-    "Lateral Condensed", "Arial Narrow", "Aptos Narrow", "Roboto Condensed",
-    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    sans-serif;
-  --font-lateral-standard:
-    "Lateral Standard", Arial, Aptos, ui-sans-serif, system-ui, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
-  /* One heading face and one body face only. Expanded maps to the body face. */
+  /* Lateral is the only typeface in the project (files in /public/font). */
+  --font-lateral-condensed: "Lateral Condensed", sans-serif;
+  --font-lateral-standard: "Lateral Standard", sans-serif;
+  /* No Expanded files supplied; callouts use Standard. */
   --font-lateral-expanded: var(--font-lateral-standard);
   --font-montserrat: var(--font-lateral-standard);
   --font-display: var(--font-lateral-condensed);
@@ -295,19 +312,6 @@ li {
   border-radius: var(--radius-full);
 }
 
-.gradient-text {
-  background: linear-gradient(
-    120deg,
-    var(--navy) 0%,
-    var(--navy-muted) 70%,
-    var(--blue) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-}
-
 /* ==========================================================================
    HERO
    ========================================================================== */
@@ -387,7 +391,6 @@ li {
   letter-spacing: -0.055em;
   color: #fff;
   text-wrap: balance;
-  text-shadow: 0 12px 32px oklch(0 0 0 / 0.34);
 }
 
 .page-hero__text {
@@ -396,7 +399,6 @@ li {
   font-size: clamp(1rem, 0.8vw + 0.72rem, 1.16rem);
   line-height: 1.75;
   color: oklch(97% 0.01 255 / 0.95);
-  text-shadow: 0 6px 18px oklch(0 0 0 / 0.24);
 }
 
 .hero-actions {
@@ -1921,6 +1923,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-display) !important;
+  font-weight: 700;
 }
 
 /* Short callouts use the body face; no third typeface. */
@@ -1957,3 +1960,4 @@ i,
 :is(h1, h2, h3, h4, h5, h6) :is(em, i) {
   font-style: normal;
 }
+

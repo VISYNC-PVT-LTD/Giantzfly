@@ -74,10 +74,8 @@
   font-variant-numeric: tabular-nums;
 }
 
-.statValue em {
-  font-style: normal;
+.statValue .sub {
   font-size: 0.55em;
-  color: var(--blue, #1f6fb2);
   margin-left: 0.06em;
 }
 

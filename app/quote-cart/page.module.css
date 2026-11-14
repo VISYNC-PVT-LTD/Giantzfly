@@ -328,8 +328,7 @@
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--blue);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration: none;
   cursor: pointer;
 }
 
@@ -608,7 +607,7 @@
 }
 
 .contactRow a:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .moreLink {

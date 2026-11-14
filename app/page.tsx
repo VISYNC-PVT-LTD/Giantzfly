@@ -29,17 +29,18 @@ export default async function HomePage() {
           <div className={styles.heroCopy}>
             <p className={styles.heroEyebrow}>
               <Globe2 size={15} strokeWidth={2} aria-hidden="true" />
-              Spices · Makhana · Dry Fruits
+              Spices · Sprouted Atta · Dehydrated Fruits · Makhana
             </p>
             <h1 className={styles.heroTitle}>
               <span>From Indian Origins</span>
               <span className={styles.heroAccent}>to Global Markets.</span>
             </h1>
             <p className={styles.heroText}>
-              Export-ready spices, makhana and dry fruits for importers,
-              distributors, supermarket buyers and sourcing teams. Supplied to
-              your specification, with private-label packaging, pre-shipment
-              quality checks and EXW, FOB or CIF quotations.
+              Export-ready Indian spices, sprouted atta, dehydrated fruits and
+              vegetables, fruit powders and makhana for importers, distributors,
+              supermarket buyers and sourcing teams. Supplied to your
+              specification, with private-label packaging, pre-shipment quality
+              checks and EXW, FOB or CIF quotations.
             </p>
             <div className={styles.heroActions}>
               <Link href="/products" className={styles.heroPrimary}>

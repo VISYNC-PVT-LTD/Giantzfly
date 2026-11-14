@@ -100,7 +100,7 @@ export default async function CertificationsPage() {
               <div key={r.id} className={styles.row} role="row">
                 <span role="cell">
                   <strong>{r.name}</strong>
-                  <em>{r.authority}</em>
+                  <span className={styles.sub}>{r.authority}</span>
                 </span>
                 <span role="cell" className={styles.number}>{r.number}</span>
                 <span role="cell">{r.detail}</span>

@@ -115,7 +115,7 @@ export default function Footer() {
           <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "var(--text-xs)", color: "oklch(72% 0.10 240 / 0.4)", letterSpacing: "0.06em" }}>
             © {year} GiantzFly Exim LLP. All rights reserved.
           </p>
-          <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "clamp(0.875rem, 0.8rem + 0.3vw, 1.125rem)", fontStyle: "italic", color: "oklch(72% 0.10 240 / 0.5)", letterSpacing: "-0.01em" }}>
+          <p style={{ fontFamily: "var(--font-montserrat)", fontSize: "clamp(0.875rem, 0.8rem + 0.3vw, 1.125rem)", color: "oklch(72% 0.10 240 / 0.5)", letterSpacing: "-0.01em" }}>
             Every pouch that leaves India carries a promise.
           </p>
         </div>
