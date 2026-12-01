@@ -140,6 +140,7 @@ const product = defineType({
     defineField({
       name: "pricePerUnit",
       title: "Price Per Unit",
+      description: "Not shown on the website. Buyers enquire for the price.",
       type: "string",
       group: "trade",
     }),

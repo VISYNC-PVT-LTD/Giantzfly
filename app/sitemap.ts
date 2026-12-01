@@ -6,7 +6,8 @@ export const revalidate = 3600;
 
 const STATIC_PATHS = [
   "", "/products", "/certifications", "/contact", "/about", "/about/director",
-  "/about/mission", "/about/vision", "/services", "/packaging", "/privacy-policy", "/terms",
+  "/about/mission", "/about/vision", "/services", "/services/packaging-consultancy", "/services/packaging-material-exports",
+  "/services/private-label", "/services/sustainable-packaging", "/packaging", "/privacy-policy", "/terms",
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

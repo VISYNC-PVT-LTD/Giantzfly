@@ -71,7 +71,6 @@ async function productDoc(p) {
     moq: p.moq,
     moqUnit: p.moqUnit,
     moqOptions: p.moqOptions,
-    pricePerUnit: p.pricePerUnit,
     hsCode: p.hsCode,
     shelfLife: p.shelfLife,
     leadTime: p.leadTime,

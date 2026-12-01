@@ -5,11 +5,8 @@ import type { SiteSettings } from "./settings";
 const defaultSettings = normalizeSiteSettings(null);
 export const WHATSAPP_NUMBER = defaultSettings.whatsappNumber;
 
-export function buildEnquiryMessage(
-  buyer: BuyerForm,
-  items: Array<QuoteItem | QuoteRequestItem>,
-) {
-  const productLines = items
+export function buildProductLines(items: Array<QuoteItem | QuoteRequestItem>) {
+  return items
     .map((item, index) => {
       const grade = item.product.grade || "As required";
       const quantity = String(item.quantity).trim();
@@ -18,7 +15,12 @@ export function buildEnquiryMessage(
       return `${index + 1}. ${item.product.name} — ${grade} — ${item.packaging || "To be discussed"} — Qty: ${quantityWithUnit || "MOQ discussion"}${item.notes ? ` — ${item.notes}` : ""}`;
     })
     .join("\n");
+}
 
+export function buildEnquiryMessage(
+  buyer: BuyerForm,
+  items: Array<QuoteItem | QuoteRequestItem>,
+) {
   return [
     "New Export Enquiry — Giantzfly",
     "——————————————",
@@ -26,7 +28,7 @@ export function buildEnquiryMessage(
     `Contact: ${buyer.email} | ${buyer.whatsapp}`,
     "——————————————",
     "PRODUCTS REQUESTED:",
-    productLines,
+    buildProductLines(items),
     "——————————————",
     `Notes: ${buyer.notes || "—"}`,
     "——————————————",
@@ -40,12 +42,4 @@ export function buildWhatsAppURL(
   settings: Pick<SiteSettings, "whatsappNumber"> = defaultSettings,
 ) {
   return `https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(buildEnquiryMessage(buyer, items))}`;
-}
-
-export function buildEmailURL(
-  buyer: BuyerForm,
-  items: Array<QuoteItem | QuoteRequestItem>,
-  settings: Pick<SiteSettings, "emailHref"> = defaultSettings,
-) {
-  return `${settings.emailHref}?subject=${encodeURIComponent("Trade Enquiry — Giantzfly")}&body=${encodeURIComponent(buildEnquiryMessage(buyer, items))}`;
 }

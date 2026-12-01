@@ -4,7 +4,8 @@ import filledPrices from "./prices.json";
 
 /**
  * Per-kg price list supplied by the Giantzfly team (October 2026).
- * Prices are in INR per kg. Taxes and transport are charged as applicable.
+ * Prices are in INR per kg and are kept for reference only. The website does
+ * not publish them: buyers enquire for a quotation.
  * Minimum pack 50 g. Minimum order 2 kg per product.
  */
 export const PRICE_NOTE = "Taxes and transport as applicable.";
@@ -194,7 +195,6 @@ export const priceListProducts: Product[] = groups.flatMap((group) =>
         ? { image: row.image ?? `/assets/categories/${group.category}.png` }
         : { image: row.image ?? `/products/${slug}-main.webp`, imageSecondary: `/products/${slug}.webp` }),
       badge: row.badge,
-      pricePerUnit: kg(row.price),
       form,
       valueAddition: "Private label and custom pack sizes",
     } as Product;

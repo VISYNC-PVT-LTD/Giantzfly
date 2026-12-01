@@ -3,7 +3,8 @@ import s from "@/components/story/story.module.css";
 import b from "@/components/story/brief.module.css";
 
 export const metadata = {
-  title: "About Us | Giantzfly Exim LLP",
+  alternates: { canonical: "/about" },
+  title: "About Us",
   description:
     "How Giantzfly Exim LLP moves Indian spices, dry fruits, vegetables and makhana from origin to overseas shelves.",
 };

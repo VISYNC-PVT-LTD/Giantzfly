@@ -2,7 +2,8 @@ import Link from "next/link";
 import s from "@/components/story/story.module.css";
 
 export const metadata = {
-  title: "Our Vision | Giantzfly Exim LLP",
+  alternates: { canonical: "/about/vision" },
+  title: "Our Vision",
   description:
     "Where Giantzfly Exim LLP is taking Indian spices, produce and makhana next.",
 };

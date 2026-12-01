@@ -1,6 +1,6 @@
 import type { Product } from "@/types";
 import { exportMarketNames } from "./export-markets";
-import { existingPrices, priceListProducts } from "./price-list";
+import { priceListProducts } from "./price-list";
 
 const baseProducts: Product[] = [
   {
@@ -1193,7 +1193,6 @@ baseProducts.forEach((p) => {
     "500 Kg (negotiable based on product, grade and destination)",
   ];
   p.exportMarkets = exportMarketNames;
-  p.pricePerUnit = existingPrices[p.slug];
 });
 
 // Raw Banana and Ripe Banana powders on the price list replace the generic banana powder line.

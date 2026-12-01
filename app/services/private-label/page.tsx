@@ -3,7 +3,8 @@ import s from "@/components/story/story.module.css";
 import b from "@/components/story/brief.module.css";
 
 export const metadata = {
-  title: "Private Label | Giantzfly Exim LLP",
+  alternates: { canonical: "/services/private-label" },
+  title: "Private Label",
   description:
     "Your brand on our supply chain: private-label spices, dry fruits and makhana packed, labelled and shipped from India.",
 };

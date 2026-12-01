@@ -37,7 +37,8 @@ const DIRECTORS = [
 ];
 
 export const metadata = {
-  title: "Meet a Director | Giantzfly Exim LLP",
+  alternates: { canonical: "/about/director" },
+  title: "Meet a Director",
   description:
     "The person who signs your sample, your seal and your paperwork at Giantzfly Exim LLP.",
 };

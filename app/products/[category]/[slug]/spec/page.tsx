@@ -49,7 +49,7 @@ export default async function SpecSheetPage({ params }: Params) {
     ["Container loading", product.containerLoading ?? AGREED],
     ["Incoterms", "EXW, FOB, CFR, CIF"],
     ["Export port", company.exportPort],
-    ["Indicative price", product.pricePerUnit ? `${product.pricePerUnit}. Taxes and transport as applicable.` : "On request"],
+    ["Price", "On enquiry. Ask for a written quotation."],
   ];
 
   return (

@@ -3,7 +3,8 @@ import s from "@/components/story/story.module.css";
 import b from "@/components/story/brief.module.css";
 
 export const metadata = {
-  title: "Our Mission | Giantzfly Exim LLP",
+  alternates: { canonical: "/about/mission" },
+  title: "Our Mission",
   description:
     "The standard Giantzfly Exim LLP holds on every lot: grade before price, packing for the journey, paperwork finished early.",
 };

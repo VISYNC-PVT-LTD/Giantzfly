@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { SiteSettings } from "@/lib/settings";
 import { exportMarkets } from "@/data/export-markets";
 import { company, registeredOfficeLine, registrations } from "@/data/company";
+import CookieSettingsButton from "@/components/analytics/CookieSettingsButton";
 import styles from "./Footer.module.css";
 
 export default function Footer({ settings }: { settings: SiteSettings }) {
@@ -91,6 +92,7 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
             <Link href="/privacy-policy">Privacy Policy</Link>
             <span aria-hidden="true">|</span>
             <Link href="/terms">Terms &amp; Conditions</Link>
+            <CookieSettingsButton />
           </span>
           <span className={styles.credit}>
             Made by <strong>VISYNC</strong>

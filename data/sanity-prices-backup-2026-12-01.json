@@ -1,0 +1,324 @@
+[
+  {
+    "_id": "product-dfr-01",
+    "_rev": "wi4S2bIz0dHA9v7A4X7OcL",
+    "name": "Orange Slices",
+    "pricePerUnit": "₹1,380 / kg",
+    "slug": "orange-slices"
+  },
+  {
+    "_id": "product-dfr-02",
+    "_rev": "RxcxigbY2pUeqtVOprCB7m",
+    "name": "Apple Slices",
+    "pricePerUnit": "₹2,250 / kg",
+    "slug": "apple-slices"
+  },
+  {
+    "_id": "product-dfr-03",
+    "_rev": "RxcxigbY2pUeqtVOprCBfq",
+    "name": "Pineapple Slices",
+    "pricePerUnit": "₹2,400 / kg",
+    "slug": "pineapple-slices"
+  },
+  {
+    "_id": "product-dfr-04",
+    "_rev": "vz4OSeTs5H7G2lpwEgfcQo",
+    "name": "Alphonso Mango Slices",
+    "pricePerUnit": "₹2,800 / kg",
+    "slug": "alphonso-mango-slices"
+  },
+  {
+    "_id": "product-dfr-05",
+    "_rev": "wi4S2bIz0dHA9v7A4X7Q5n",
+    "name": "Strawberry Slices",
+    "pricePerUnit": "₹3,600 / kg",
+    "slug": "strawberry-slices"
+  },
+  {
+    "_id": "product-dfr-06",
+    "_rev": "vz4OSeTs5H7G2lpwEgfczp",
+    "name": "Golden Kiwi Slices",
+    "pricePerUnit": "₹2,250 / kg",
+    "slug": "golden-kiwi-slices"
+  },
+  {
+    "_id": "product-dfr-07",
+    "_rev": "vz4OSeTs5H7G2lpwEgfdFz",
+    "name": "Chikoo Slices",
+    "pricePerUnit": "₹1,100 / kg",
+    "slug": "chikoo-slices"
+  },
+  {
+    "_id": "product-dfr-08",
+    "_rev": "RxcxigbY2pUeqtVOprCDs6",
+    "name": "Red Dragon Slices",
+    "pricePerUnit": "₹1,800 / kg",
+    "slug": "red-dragon-slices"
+  },
+  {
+    "_id": "product-dfr-09",
+    "_rev": "vz4OSeTs5H7G2lpwEgfdmJ",
+    "name": "Blueberry Whole",
+    "pricePerUnit": "₹3,200 / kg",
+    "slug": "blueberry-whole"
+  },
+  {
+    "_id": "product-dfr-10",
+    "_rev": "RxcxigbY2pUeqtVOprCEQA",
+    "name": "Black Jamun",
+    "pricePerUnit": "₹3,800 / kg",
+    "slug": "black-jamun"
+  },
+  {
+    "_id": "product-dv-01",
+    "_rev": "vz4OSeTs5H7G2lpwEgfim4",
+    "name": "Karela Slices",
+    "pricePerUnit": "₹1,400 / kg",
+    "slug": "karela-slices"
+  },
+  {
+    "_id": "product-dv-02",
+    "_rev": "RxcxigbY2pUeqtVOprCJ8Y",
+    "name": "Bhindi Cuts",
+    "pricePerUnit": "₹1,200 / kg",
+    "slug": "bhindi-cuts"
+  },
+  {
+    "_id": "product-dv-03",
+    "_rev": "RxcxigbY2pUeqtVOprCJY6",
+    "name": "Amla Shreds",
+    "pricePerUnit": "₹900 / kg",
+    "slug": "amla-shreds"
+  },
+  {
+    "_id": "product-dv-04",
+    "_rev": "RxcxigbY2pUeqtVOprCJp8",
+    "name": "Lemon Slices",
+    "pricePerUnit": "₹1,400 / kg",
+    "slug": "lemon-slices"
+  },
+  {
+    "_id": "product-dv-05",
+    "_rev": "wi4S2bIz0dHA9v7A4X7W9l",
+    "name": "Tomato Slices",
+    "pricePerUnit": "₹1,200 / kg",
+    "slug": "tomato-slices"
+  },
+  {
+    "_id": "product-dv-06",
+    "_rev": "wi4S2bIz0dHA9v7A4X7WU5",
+    "name": "Cherry Tomato Cuts",
+    "pricePerUnit": "₹1,800 / kg",
+    "slug": "cherry-tomato-cuts"
+  },
+  {
+    "_id": "product-fp-01",
+    "_rev": "vz4OSeTs5H7G2lpwEgfebU",
+    "name": "Raw Mango Powder (Amchur)",
+    "pricePerUnit": "₹800 / kg",
+    "slug": "raw-mango-powder-amchur"
+  },
+  {
+    "_id": "product-fp-02",
+    "_rev": "wi4S2bIz0dHA9v7A4X7RP5",
+    "name": "Blueberry Powder",
+    "pricePerUnit": "₹3,200 / kg",
+    "slug": "blueberry-powder"
+  },
+  {
+    "_id": "product-fp-03",
+    "_rev": "RxcxigbY2pUeqtVOprCFI6",
+    "name": "Acai Berry Powder",
+    "pricePerUnit": "₹15,000 / kg",
+    "slug": "acai-berry-powder"
+  },
+  {
+    "_id": "product-fp-04",
+    "_rev": "vz4OSeTs5H7G2lpwEgffNy",
+    "name": "Strawberry Powder",
+    "pricePerUnit": "₹3,600 / kg",
+    "slug": "strawberry-powder"
+  },
+  {
+    "_id": "product-fp-05",
+    "_rev": "RxcxigbY2pUeqtVOprCFyg",
+    "name": "Chikoo Powder",
+    "pricePerUnit": "₹1,100 / kg",
+    "slug": "chikoo-powder"
+  },
+  {
+    "_id": "product-fp-06",
+    "_rev": "wi4S2bIz0dHA9v7A4X7SYD",
+    "name": "Alphonso Mango Powder",
+    "pricePerUnit": "₹2,800 / kg",
+    "slug": "alphonso-mango-powder"
+  },
+  {
+    "_id": "product-fp-07",
+    "_rev": "vz4OSeTs5H7G2lpwEgfgAS",
+    "name": "Raw Banana Powder",
+    "pricePerUnit": "₹500 / kg",
+    "slug": "raw-banana-powder"
+  },
+  {
+    "_id": "product-fp-08",
+    "_rev": "vz4OSeTs5H7G2lpwEgfgQc",
+    "name": "Ripe Banana Powder",
+    "pricePerUnit": "₹650 / kg",
+    "slug": "ripe-banana-powder"
+  },
+  {
+    "_id": "product-fp-09",
+    "_rev": "vz4OSeTs5H7G2lpwEgfgYh",
+    "name": "Orange Peel Powder",
+    "pricePerUnit": "₹150 / kg",
+    "slug": "orange-peel-powder"
+  },
+  {
+    "_id": "product-fp-10",
+    "_rev": "vz4OSeTs5H7G2lpwEgfggm",
+    "name": "Black Jamun Powder",
+    "pricePerUnit": "₹3,800 / kg",
+    "slug": "black-jamun-powder"
+  },
+  {
+    "_id": "product-fp-11",
+    "_rev": "vz4OSeTs5H7G2lpwEgfhLB",
+    "name": "Pink Guava Powder",
+    "pricePerUnit": "₹1,400 / kg",
+    "slug": "pink-guava-powder"
+  },
+  {
+    "_id": "product-fp-12",
+    "_rev": "vz4OSeTs5H7G2lpwEgfhbL",
+    "name": "Red Dragon Powder",
+    "pricePerUnit": "₹1,800 / kg",
+    "slug": "red-dragon-powder"
+  },
+  {
+    "_id": "product-mk-03",
+    "_rev": "wi4S2bIz0dHA9v7A4X7X8j",
+    "name": "Roasted Edamame",
+    "pricePerUnit": "₹1,000 / kg",
+    "slug": "roasted-edamame"
+  },
+  {
+    "_id": "product-mk-04",
+    "_rev": "vz4OSeTs5H7G2lpwEgfl28",
+    "name": "Crispy Red Dragon Chips",
+    "pricePerUnit": "₹2,100 / kg",
+    "slug": "crispy-red-dragon-chips"
+  },
+  {
+    "_id": "product-mk-05",
+    "_rev": "wi4S2bIz0dHA9v7A4X7YLF",
+    "name": "Crispy Pineapple Chips",
+    "pricePerUnit": "₹3,000 / kg",
+    "slug": "crispy-pineapple-chips"
+  },
+  {
+    "_id": "product-ps-05",
+    "_rev": "RxcxigbY2pUeqtVOprC0H0",
+    "name": "Garlic Powder",
+    "pricePerUnit": "₹1,800 / kg",
+    "slug": "garlic-powder"
+  },
+  {
+    "_id": "product-ps-06",
+    "_rev": "RxcxigbY2pUeqtVOprC0mE",
+    "name": "Onion Powder",
+    "pricePerUnit": "₹950 / kg",
+    "slug": "onion-powder"
+  },
+  {
+    "_id": "product-ps-07",
+    "_rev": "vz4OSeTs5H7G2lpwEgfPsN",
+    "name": "Ginger Powder",
+    "pricePerUnit": "₹1,000 / kg",
+    "slug": "ginger-powder"
+  },
+  {
+    "_id": "product-ps-11",
+    "_rev": "vz4OSeTs5H7G2lpwEgfkNj",
+    "name": "Beetroot Powder",
+    "pricePerUnit": "₹1,400 / kg",
+    "slug": "beetroot-powder"
+  },
+  {
+    "_id": "product-ps-12",
+    "_rev": "wi4S2bIz0dHA9v7A4X7ULz",
+    "name": "Tomato Powder",
+    "pricePerUnit": "₹1,200 / kg",
+    "slug": "tomato-powder"
+  },
+  {
+    "_id": "product-ps-13",
+    "_rev": "vz4OSeTs5H7G2lpwEgfidz",
+    "name": "Green Chilli Powder",
+    "pricePerUnit": "₹1,800 / kg",
+    "slug": "green-chilli-powder"
+  },
+  {
+    "_id": "product-sa-01",
+    "_rev": "RxcxigbY2pUeqtVOprC9L4",
+    "name": "Sprouted Jowar Atta",
+    "pricePerUnit": "₹420 / kg",
+    "slug": "sprouted-jowar-atta"
+  },
+  {
+    "_id": "product-sa-02",
+    "_rev": "vz4OSeTs5H7G2lpwEgfYmY",
+    "name": "Sprouted Ragi Atta",
+    "pricePerUnit": "₹460 / kg",
+    "slug": "sprouted-ragi-atta"
+  },
+  {
+    "_id": "product-sa-03",
+    "_rev": "vz4OSeTs5H7G2lpwEgfZIs",
+    "name": "Sprouted Rajgira Atta",
+    "pricePerUnit": "₹540 / kg",
+    "slug": "sprouted-rajgira-atta"
+  },
+  {
+    "_id": "product-sa-04",
+    "_rev": "vz4OSeTs5H7G2lpwEgfZpC",
+    "name": "Sprouted Bajra Atta",
+    "pricePerUnit": "₹380 / kg",
+    "slug": "sprouted-bajra-atta"
+  },
+  {
+    "_id": "product-sa-05",
+    "_rev": "wi4S2bIz0dHA9v7A4X7MeP",
+    "name": "Sprouted Wheat Atta",
+    "pricePerUnit": "₹220 / kg",
+    "slug": "sprouted-wheat-atta"
+  },
+  {
+    "_id": "product-sa-06",
+    "_rev": "RxcxigbY2pUeqtVOprCAIg",
+    "name": "Sprouted Chickpea Atta",
+    "pricePerUnit": "₹510 / kg",
+    "slug": "sprouted-chickpea-atta"
+  },
+  {
+    "_id": "product-sa-07",
+    "_rev": "RxcxigbY2pUeqtVOprCAZi",
+    "name": "Sprouted Moong Atta",
+    "pricePerUnit": "₹510 / kg",
+    "slug": "sprouted-moong-atta"
+  },
+  {
+    "_id": "product-sa-08",
+    "_rev": "vz4OSeTs5H7G2lpwEgfbDO",
+    "name": "Sprouted Masoor Atta",
+    "pricePerUnit": "₹440 / kg",
+    "slug": "sprouted-masoor-atta"
+  },
+  {
+    "_id": "product-sa-09",
+    "_rev": "wi4S2bIz0dHA9v7A4X7O7r",
+    "name": "Sprouted Matki Atta",
+    "pricePerUnit": "₹510 / kg",
+    "slug": "sprouted-matki-atta"
+  }
+]

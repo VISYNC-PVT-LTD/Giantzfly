@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "audit:runtime": "npm audit --omit=dev",
+    "indexnow": "node scripts/indexnow.mjs",
     "products:delete": "node scripts/delete-products.mjs",
     "products:delete:assets": "node scripts/delete-products.mjs --assets",
     "products:import": "node scripts/import-products.mjs",

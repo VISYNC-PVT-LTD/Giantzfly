@@ -5,6 +5,7 @@ import { services } from "./services-content";
 import styles from "./services.module.css";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Our Services",
   description:
     "Packaging consultancy services, packaging material exports, private label product development and sustainable packaging from Giantzfly Exim LLP.",

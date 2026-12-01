@@ -3,7 +3,8 @@ import s from "@/components/story/story.module.css";
 import b from "@/components/story/brief.module.css";
 
 export const metadata = {
-  title: "Packaging Material Exports | Giantzfly Exim LLP",
+  alternates: { canonical: "/services/packaging-material-exports" },
+  title: "Packaging Material Exports",
   description:
     "Export-grade cartons, films, pouches and pallet materials supplied from India as a standalone line.",
 };

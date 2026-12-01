@@ -52,12 +52,15 @@ export default function ProductCard({ product }: { product: Product }) {
             <span className={styles.label}>Grade</span>
             <span className={styles.value}>{product.grade || "On request"}</span>
           </div>
-          {product.pricePerUnit && (
-            <div>
-              <span className={styles.label}>Price</span>
-              <span className={styles.value}>{product.pricePerUnit}</span>
-            </div>
-          )}
+          <div>
+            <span className={styles.label}>Price</span>
+            <Link
+              href={`/contact?${new URLSearchParams({ product: product.name, request: "price" })}`}
+              className={styles.value}
+            >
+              Ask for price
+            </Link>
+          </div>
           <div>
             <span className={styles.label}>MOQ</span>
             <span className={styles.value}>

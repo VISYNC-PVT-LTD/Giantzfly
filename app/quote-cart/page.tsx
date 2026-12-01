@@ -14,7 +14,8 @@ import {
 import { useQuoteCart } from "@/context/QuoteCartContext";
 import { useContactSettings } from "@/context/ContactSettingsContext";
 import { categories } from "@/data/products";
-import { buildEmailURL, buildWhatsAppURL } from "@/lib/whatsapp";
+import { trackEvent } from "@/lib/analytics";
+import { buildProductLines, buildWhatsAppURL } from "@/lib/whatsapp";
 import type { QuoteRequestItem } from "@/types";
 import styles from "./page.module.css";
 
@@ -59,15 +60,6 @@ const TRADE_TIPS = [
   "Taxes and transport are charged as applicable.",
 ];
 
-/** Reads the numeric rate from a label such as "₹1,380 / kg". */
-function rateOf(label?: string): number | null {
-  if (!label) return null;
-  const match = label.replace(/,/g, "").match(/(\d+(?:\.\d+)?)/);
-  return match ? Number(match[1]) : null;
-}
-
-const inr = (value: number) => `₹${Math.round(value).toLocaleString("en-IN")}`;
-
 const categoryName = (slug: string) =>
   categories.find((c) => c.slug === slug)?.name ?? slug;
 
@@ -76,6 +68,9 @@ export default function QuoteCartPage() {
   const { items, removeItem, updateItem, clearCart } = useQuoteCart();
   const [customLines, setCustomLines] = useState<QuoteLine[]>([]);
   const [buyer, setBuyer] = useState<BuyerForm>(initialBuyer);
+
+  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [sendError, setSendError] = useState("");
 
   // Lift any line below its minimum order (for example 1 kg added from a product page).
   useEffect(() => {
@@ -123,21 +118,56 @@ export default function QuoteCartPage() {
     return [...cartItems, ...manualItems];
   }, [items, customLines]);
 
-  const indicative = useMemo(
-    () =>
-      items.reduce((sum, item) => {
-        const rate = rateOf(item.product.pricePerUnit);
-        return rate ? sum + rate * item.quantity : sum;
-      }, 0),
-    [items],
-  );
-
   const whatsappUrl = buildWhatsAppURL(buyer, enquiryItems, settings);
-  const emailUrl = buildEmailURL(buyer, enquiryItems, settings);
 
-  const buyerReady = Boolean(buyer.name.trim() && buyer.email.trim());
+  const buyerReady = Boolean(buyer.name.trim() && buyer.email.trim() && buyer.country.trim());
   const step = enquiryItems.length === 0 ? 0 : buyerReady ? 2 : 1;
   const canSend = enquiryItems.length > 0;
+  const sent = status === "success" && !canSend;
+
+  async function sendEnquiry() {
+    if (status === "loading" || !canSend) return;
+    if (!buyerReady) {
+      setSendError("Add your name, email and country to send.");
+      setStatus("error");
+      return;
+    }
+    setStatus("loading");
+    setSendError("");
+    const count = enquiryItems.length;
+    try {
+      const res = await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: buyer.name,
+          company: buyer.company,
+          country: buyer.country,
+          email: buyer.email,
+          whatsapp: buyer.whatsapp,
+          targetPort: buyer.country,
+          productSpec: `Quote cart: ${count} ${count === 1 ? "product" : "products"}`,
+          message: [buildProductLines(enquiryItems), buyer.notes && `Notes: ${buyer.notes}`]
+            .filter(Boolean)
+            .join("\n\n"),
+        }),
+      });
+      const data = res.ok ? await res.json() : null;
+      if (data?.success === true) {
+        trackEvent("generate_lead", { form: "quote_cart" });
+        clearCart();
+        setCustomLines([]);
+        setStatus("success");
+        return;
+      }
+      setSendError(res.status === 400
+        ? "Please check your details and email address, then try again."
+        : "We could not send your enquiry. Please try again or use WhatsApp.");
+    } catch {
+      setSendError("We could not send your enquiry. Check your connection and try again.");
+    }
+    setStatus("error");
+  }
 
   return (
     <section className={styles.page}>
@@ -193,7 +223,6 @@ export default function QuoteCartPage() {
                   {items.map((item) => {
                     const { product } = item;
                     const min = Number(product.moq) || 1;
-                    const rate = rateOf(product.pricePerUnit);
                     const setQty = (next: number) =>
                       updateItem(product.id, { quantity: Math.max(min, next) });
                     return (
@@ -217,7 +246,6 @@ export default function QuoteCartPage() {
                               </Link>
                               <p className={styles.itemMeta}>
                                 {categoryName(product.category)}
-                                {product.pricePerUnit ? `, ${product.pricePerUnit}` : ""}
                               </p>
                             </div>
                             <button
@@ -274,11 +302,6 @@ export default function QuoteCartPage() {
                                   <Plus size={14} />
                                 </button>
                               </div>
-                            </div>
-
-                            <div className={`${styles.control} ${styles.lineTotal}`}>
-                              <span>Line value</span>
-                              <strong>{rate ? inr(rate * item.quantity) : "On request"}</strong>
                             </div>
                           </div>
                         </div>
@@ -396,13 +419,13 @@ export default function QuoteCartPage() {
                   <dd>{customLines.filter((l) => l.product.trim()).length}</dd>
                 </div>
                 <div className={styles.totalRow}>
-                  <dt>Indicative value</dt>
-                  <dd>{indicative > 0 ? inr(indicative) : "On request"}</dd>
+                  <dt>Price</dt>
+                  <dd>On enquiry</dd>
                 </div>
               </dl>
               <p className={styles.fine}>
-                Based on listed per-kg rates. Taxes and transport as applicable. Final
-                pricing is confirmed in the quotation.
+                Send your enquiry to get the price. We reply with a written
+                quotation. Taxes and transport as applicable.
               </p>
 
               <div className={styles.buyerGrid}>
@@ -452,19 +475,26 @@ export default function QuoteCartPage() {
                   <MessageCircle size={18} />
                   Send on WhatsApp
                 </a>
-                <a
-                  href={canSend ? emailUrl : undefined}
-                  aria-disabled={!canSend}
+                <button
+                  type="button"
+                  onClick={sendEnquiry}
+                  disabled={!canSend || status === "loading"}
                   className={`${styles.sendBtn} ${styles.sendSecondary} ${
                     canSend ? "" : styles.sendOff
                   }`}
                 >
                   <Mail size={18} />
-                  Send by email
-                </a>
-                {!canSend && (
-                  <p className={styles.fine}>Add at least one product to send.</p>
-                )}
+                  {status === "loading" ? "Sending..." : "Send enquiry by email"}
+                </button>
+                <p className={styles.fine} role="status">
+                  {sent
+                    ? "Enquiry received. Our trade desk replies within one business day."
+                    : !canSend
+                      ? "Add at least one product to send."
+                      : status === "error"
+                        ? sendError
+                        : ""}
+                </p>
               </div>
 
               <div className={styles.contactRow}>

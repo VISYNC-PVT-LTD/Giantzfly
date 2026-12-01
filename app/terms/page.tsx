@@ -3,6 +3,7 @@ import b from "@/components/story/brief.module.css";
 import { getSiteSettings } from "@/lib/settings";
 
 export const metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms & Conditions",
   description: "Terms governing the use of Giantzfly's website and trade services.",
 };

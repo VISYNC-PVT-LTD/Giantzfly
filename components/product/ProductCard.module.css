@@ -118,6 +118,10 @@
   letter-spacing: 0.08em;
   font-weight: 700;
 }
+a.value {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .value {
   display: block;
   color: var(--navy-muted);

@@ -3,7 +3,8 @@ import s from "@/components/story/story.module.css";
 import b from "@/components/story/brief.module.css";
 
 export const metadata = {
-  title: "Packaging Consultancy | Giantzfly Exim LLP",
+  alternates: { canonical: "/services/packaging-consultancy" },
+  title: "Packaging Consultancy",
   description:
     "We design export packaging around the lane it has to survive: material, structure, labelling and load plan.",
 };

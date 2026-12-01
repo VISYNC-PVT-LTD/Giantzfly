@@ -1,0 +1,66 @@
+.banner {
+  position: fixed;
+  inset: auto 1rem 1rem 1rem;
+  z-index: 1000;
+  max-width: 34rem;
+  padding: 1.25rem;
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px -18px rgb(6 38 84 / 0.45);
+  font-family: var(--font-montserrat);
+}
+
+.text {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.text a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Both choices look the same on purpose: declining must be as easy as accepting. */
+.button {
+  flex: 1;
+  min-height: 44px;
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+  background: var(--navy);
+  color: var(--text-inverse);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--navy-muted);
+}
+
+.settings {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.settings:hover {
+  text-decoration: underline;
+}
+
+@media print {
+  .banner {
+    display: none;
+  }
+}

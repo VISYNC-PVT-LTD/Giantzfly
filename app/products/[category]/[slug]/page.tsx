@@ -50,24 +50,12 @@ export default async function ProductDetailPage({ params }: Params) {
   const relatedProducts = await getRelatedProducts(category, slug);
   const categoryName = getCategoryMeta(category)?.name ?? category.replaceAll("-", " ");
   const productUrl = `${SITE_URL}/products/${category}/${slug}`;
-  const absoluteImage = product.image.startsWith("/") ? `${SITE_URL}${product.image}` : product.image;
   const enquiryHref = (request: string) =>
     `/contact?${new URLSearchParams({ product: product.name, request }).toString()}`;
 
+  // No Product markup: prices are not published, and Google rejects Product
+  // markup that has no offer, review or rating.
   const structuredData = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: product.name,
-      description: product.description || product.shortDescription,
-      image: [absoluteImage],
-      url: productUrl,
-      category: categoryName,
-      brand: { "@type": "Brand", name: "Giantzfly" },
-      manufacturer: { "@type": "Organization", name: company.legalName, url: SITE_URL },
-      countryOfOrigin: { "@type": "Country", name: "India" },
-      ...(product.hsCode ? { additionalProperty: [{ "@type": "PropertyValue", name: "HS code", value: product.hsCode }] } : {}),
-    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -107,9 +95,7 @@ export default async function ProductDetailPage({ params }: Params) {
   const tradeTerms = [
     {
       label: "Price",
-      value: product.pricePerUnit
-        ? `${product.pricePerUnit}. Taxes and transport as applicable.`
-        : "Available on request",
+      value: <Link href={enquiryHref("price")}>Enquire for price</Link>,
     },
     { label: "Shipment terms", value: "EXW / FOB / CIF / CFR" },
     { label: "Documentation", value: "COA, COO, phytosanitary on request, Other Documents provided as per request." },

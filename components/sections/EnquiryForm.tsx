@@ -43,6 +43,7 @@ const INCOTERMS = ["EXW", "FOB", "CFR", "CIF", "Not sure"];
 /** Request types a product page can pre-select through ?request=. */
 const REQUEST_LABELS: Record<string, string> = {
   quote: "Quotation",
+  price: "Price",
   sample: "Sample",
   coa: "Certificate of Analysis (COA)",
   spec: "Specification sheet",
@@ -90,7 +91,7 @@ const EMPTY_FORM = {
   message: "",
 };
 
-/** Product pages link here with ?product=<name>&request=<sample|coa|spec|quote>. */
+/** Product pages link here with ?product=<name>&request=<sample|coa|spec|quote|price>. */
 export default function EnquiryForm() {
   return (
     <Suspense fallback={<FormBody product="" request="" />}>

@@ -132,7 +132,7 @@ function buildEmailHtml(f: {
   ].join("");
 
   const messageBlock = f.message?.trim()
-    ? `<hr style="border:none;border-top:1px solid #e8e5e0;margin:24px 0;" /><p style="margin:0 0 8px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#006494;font-weight:700;">Message</p><p style="margin:0;font-size:14px;color:#4a4845;line-height:1.7;">${escapeHtml(f.message)}</p>`
+    ? `<hr style="border:none;border-top:1px solid #e8e5e0;margin:24px 0;" /><p style="margin:0 0 8px;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#006494;font-weight:700;">Message</p><p style="margin:0;font-size:14px;color:#4a4845;line-height:1.7;white-space:pre-line;">${escapeHtml(f.message)}</p>`
     : "";
 
   return `<!DOCTYPE html>

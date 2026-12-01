@@ -15,7 +15,6 @@ const productFields = `
   moqUnit,
   moqOptions,
   quantityAvailable,
-  pricePerUnit,
   hsCode,
   shelfLife,
   leadTime,

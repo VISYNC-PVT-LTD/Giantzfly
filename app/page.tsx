@@ -7,7 +7,6 @@ import Certifications from "@/components/sections/Certifications";
 import WorldMap from "@/components/sections/WorldMap";
 import HomeAccordion from "@/components/sections/HomeAccordion";
 import BusinessProcess from "@/components/sections/BusinessProcess";
-// import ProofRoom from "@/app/components/home/ProofRoom";
 import FinalCTA from "@/components/sections/FinalCTA";
 import { getPublicCertificates } from "@/lib/certificates";
 import styles from "./home.module.css";
@@ -62,7 +61,6 @@ export default async function HomePage() {
       <HomeAccordion />
       <Certifications certificates={certificates} />
       <WorldMap />
-      {/* <ProofRoom /> */}
       <BusinessProcess />
       <FinalCTA />
     </>

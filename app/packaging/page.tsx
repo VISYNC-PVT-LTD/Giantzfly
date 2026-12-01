@@ -15,6 +15,13 @@ import {
 } from "lucide-react";
 import styles from "./packaging.module.css";
 
+export const metadata = {
+  alternates: { canonical: "/packaging" },
+  title: "Packaging Services",
+  description:
+    "Packaging design, cost reduction, compliance support, testing, vendor qualification and private label development from Giantzfly Exim LLP.",
+};
+
 const consultancy = [
   [
     Palette,

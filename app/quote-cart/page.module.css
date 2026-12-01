@@ -202,7 +202,7 @@
 
 .itemControls {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) auto auto;
+  grid-template-columns: minmax(0, 1.3fr) auto;
   gap: 1rem;
   align-items: end;
   padding-top: 0.9rem;
@@ -290,15 +290,6 @@
 .stepper input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
-}
-
-.lineTotal strong {
-  min-height: 42px;
-  display: flex;
-  align-items: center;
-  font-size: 1rem;
-  color: var(--navy);
-  white-space: nowrap;
 }
 
 .iconBtn {
@@ -551,6 +542,8 @@
 }
 
 .sendBtn {
+  font-family: inherit;
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
