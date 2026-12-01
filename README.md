@@ -128,7 +128,7 @@ components/
   product/                  Product card, quote links
 
 context/                    Quote cart and contact settings providers
-data/                       Local catalog, price list, export markets, certificates
+data/                       Local catalog, product lines, export markets, certificates
 lib/                        Catalog, settings, certificate and mail helpers
 sanity/                     Schemas, Studio structure, client and queries
 scripts/                    Sanity sync and review upload scripts

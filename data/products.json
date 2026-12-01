@@ -1046,8 +1046,7 @@
     "moqOptions": [
       "1 MT",
       "500 Kg (negotiable based on product, grade and destination)"
-    ],
-    "pricePerUnit": "₹1,800 / kg"
+    ]
   },
   {
     "id": "ps-06",
@@ -1090,8 +1089,7 @@
     "moqOptions": [
       "1 MT",
       "500 Kg (negotiable based on product, grade and destination)"
-    ],
-    "pricePerUnit": "₹950 / kg"
+    ]
   },
   {
     "id": "ps-07",
@@ -1134,8 +1132,7 @@
     "moqOptions": [
       "1 MT",
       "500 Kg (negotiable based on product, grade and destination)"
-    ],
-    "pricePerUnit": "₹1,000 / kg"
+    ]
   },
   {
     "id": "ps-08",
@@ -1867,7 +1864,6 @@
     "featured": false,
     "image": "/products/sprouted-jowar-atta-main.webp",
     "imageSecondary": "/products/sprouted-jowar-atta.webp",
-    "pricePerUnit": "₹420 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -1909,7 +1905,6 @@
     "featured": false,
     "image": "/products/sprouted-ragi-atta-main.webp",
     "imageSecondary": "/products/sprouted-ragi-atta.webp",
-    "pricePerUnit": "₹460 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -1951,7 +1946,6 @@
     "featured": false,
     "image": "/products/sprouted-rajgira-atta-main.webp",
     "imageSecondary": "/products/sprouted-rajgira-atta.webp",
-    "pricePerUnit": "₹540 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -1993,7 +1987,6 @@
     "featured": false,
     "image": "/products/sprouted-bajra-atta-main.webp",
     "imageSecondary": "/products/sprouted-bajra-atta.webp",
-    "pricePerUnit": "₹380 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2035,7 +2028,6 @@
     "featured": false,
     "image": "/products/sprouted-wheat-atta-main.webp",
     "imageSecondary": "/products/sprouted-wheat-atta.webp",
-    "pricePerUnit": "₹220 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2077,7 +2069,6 @@
     "featured": false,
     "image": "/products/sprouted-chickpea-atta-main.webp",
     "imageSecondary": "/products/sprouted-chickpea-atta.webp",
-    "pricePerUnit": "₹510 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2119,7 +2110,6 @@
     "featured": false,
     "image": "/products/sprouted-moong-atta-main.webp",
     "imageSecondary": "/products/sprouted-moong-atta.webp",
-    "pricePerUnit": "₹510 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2161,7 +2151,6 @@
     "featured": false,
     "image": "/products/sprouted-masoor-atta-main.webp",
     "imageSecondary": "/products/sprouted-masoor-atta.webp",
-    "pricePerUnit": "₹440 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2203,7 +2192,6 @@
     "featured": false,
     "image": "/products/sprouted-matki-atta-main.webp",
     "imageSecondary": "/products/sprouted-matki-atta.webp",
-    "pricePerUnit": "₹510 / kg",
     "form": "Sprouted flour",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2244,7 +2232,6 @@
     "featured": false,
     "image": "/products/orange-slices-main.webp",
     "imageSecondary": "/products/orange-slices.webp",
-    "pricePerUnit": "₹1,380 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2285,7 +2272,6 @@
     "featured": false,
     "image": "/products/apple-slices-main.webp",
     "imageSecondary": "/products/apple-slices.webp",
-    "pricePerUnit": "₹2,250 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2326,7 +2312,6 @@
     "featured": false,
     "image": "/products/pineapple-slices-main.webp",
     "imageSecondary": "/products/pineapple-slices.webp",
-    "pricePerUnit": "₹2,400 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2367,7 +2352,6 @@
     "featured": false,
     "image": "/products/alphonso-mango-slices-main.webp",
     "imageSecondary": "/products/alphonso-mango-slices.webp",
-    "pricePerUnit": "₹2,800 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2408,7 +2392,6 @@
     "featured": false,
     "image": "/products/strawberry-slices-main.webp",
     "imageSecondary": "/products/strawberry-slices.webp",
-    "pricePerUnit": "₹3,600 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2449,7 +2432,6 @@
     "featured": false,
     "image": "/products/golden-kiwi-slices-main.webp",
     "imageSecondary": "/products/golden-kiwi-slices.webp",
-    "pricePerUnit": "₹2,250 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2490,7 +2472,6 @@
     "featured": false,
     "image": "/products/chikoo-slices-main.webp",
     "imageSecondary": "/products/chikoo-slices.webp",
-    "pricePerUnit": "₹1,100 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2531,7 +2512,6 @@
     "featured": false,
     "image": "/products/red-dragon-slices-main.webp",
     "imageSecondary": "/products/red-dragon-slices.webp",
-    "pricePerUnit": "₹1,800 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2572,7 +2552,6 @@
     "featured": false,
     "image": "/products/blueberry-whole-main.webp",
     "imageSecondary": "/products/blueberry-whole.webp",
-    "pricePerUnit": "₹3,200 / kg",
     "form": "Whole",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2613,7 +2592,6 @@
     "featured": false,
     "image": "/products/black-jamun-main.webp",
     "imageSecondary": "/products/black-jamun.webp",
-    "pricePerUnit": "₹3,800 / kg",
     "form": "Whole",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2653,7 +2631,6 @@
     ],
     "featured": false,
     "image": "/assets/categories/fruit-powders.png",
-    "pricePerUnit": "₹800 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2694,7 +2671,6 @@
     "featured": false,
     "image": "/products/blueberry-powder-main.webp",
     "imageSecondary": "/products/blueberry-powder.webp",
-    "pricePerUnit": "₹3,200 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2735,7 +2711,6 @@
     "featured": false,
     "image": "/products/acai-berry-powder-main.webp",
     "imageSecondary": "/products/acai-berry-powder.webp",
-    "pricePerUnit": "₹15,000 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2776,7 +2751,6 @@
     "featured": false,
     "image": "/products/strawberry-powder-main.webp",
     "imageSecondary": "/products/strawberry-powder.webp",
-    "pricePerUnit": "₹3,600 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2817,7 +2791,6 @@
     "featured": false,
     "image": "/products/chikoo-powder-main.webp",
     "imageSecondary": "/products/chikoo-powder.webp",
-    "pricePerUnit": "₹1,100 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2858,7 +2831,6 @@
     "featured": false,
     "image": "/products/alphonso-mango-powder-main.webp",
     "imageSecondary": "/products/alphonso-mango-powder.webp",
-    "pricePerUnit": "₹2,800 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2899,7 +2871,6 @@
     "featured": false,
     "image": "/products/raw-banana-powder-main.webp",
     "imageSecondary": "/products/raw-banana-powder.webp",
-    "pricePerUnit": "₹500 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2940,7 +2911,6 @@
     "featured": false,
     "image": "/products/ripe-banana-powder-main.webp",
     "imageSecondary": "/products/ripe-banana-powder.webp",
-    "pricePerUnit": "₹650 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -2981,7 +2951,6 @@
     "featured": false,
     "image": "/products/orange-peel-powder-main.webp",
     "imageSecondary": "/products/orange-peel-powder.webp",
-    "pricePerUnit": "₹150 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3022,7 +2991,6 @@
     "featured": false,
     "image": "/products/black-jamun-powder-main.webp",
     "imageSecondary": "/products/black-jamun-powder.webp",
-    "pricePerUnit": "₹3,800 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3063,7 +3031,6 @@
     "featured": false,
     "image": "/products/pink-guava-powder-main.webp",
     "imageSecondary": "/products/pink-guava-powder.webp",
-    "pricePerUnit": "₹1,400 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3104,7 +3071,6 @@
     "featured": false,
     "image": "/products/red-dragon-powder-main.webp",
     "imageSecondary": "/products/red-dragon-powder.webp",
-    "pricePerUnit": "₹1,800 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3145,7 +3111,6 @@
     "featured": false,
     "image": "/products/tomato-powder-main.webp",
     "imageSecondary": "/products/tomato-powder.webp",
-    "pricePerUnit": "₹1,200 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3186,7 +3151,6 @@
     "featured": false,
     "image": "/products/green-chilli-powder-main.webp",
     "imageSecondary": "/products/green-chilli-powder.webp",
-    "pricePerUnit": "₹1,800 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3227,7 +3191,6 @@
     "featured": false,
     "image": "/products/karela-slices-main.webp",
     "imageSecondary": "/products/karela-slices.webp",
-    "pricePerUnit": "₹1,400 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3268,7 +3231,6 @@
     "featured": false,
     "image": "/products/bhindi-cuts-main.webp",
     "imageSecondary": "/products/bhindi-cuts.webp",
-    "pricePerUnit": "₹1,200 / kg",
     "form": "Cuts",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3309,7 +3271,6 @@
     "featured": false,
     "image": "/products/amla-shreds-main.webp",
     "imageSecondary": "/products/amla-shreds.webp",
-    "pricePerUnit": "₹900 / kg",
     "form": "Shreds",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3350,7 +3311,6 @@
     "featured": false,
     "image": "/products/lemon-slices-main.webp",
     "imageSecondary": "/products/lemon-slices.webp",
-    "pricePerUnit": "₹1,400 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3391,7 +3351,6 @@
     "featured": false,
     "image": "/products/tomato-slices-main.webp",
     "imageSecondary": "/products/tomato-slices.webp",
-    "pricePerUnit": "₹1,200 / kg",
     "form": "Slices",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3432,7 +3391,6 @@
     "featured": false,
     "image": "/products/cherry-tomato-cuts-main.webp",
     "imageSecondary": "/products/cherry-tomato-cuts.webp",
-    "pricePerUnit": "₹1,800 / kg",
     "form": "Cuts",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3473,7 +3431,6 @@
     "featured": false,
     "image": "/products/beetroot-powder-main.webp",
     "imageSecondary": "/products/beetroot-powder.webp",
-    "pricePerUnit": "₹1,400 / kg",
     "form": "Fine powder",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3515,7 +3472,6 @@
     "image": "/products/roasted-edamame-main.webp",
     "imageSecondary": "/products/roasted-edamame.webp",
     "badge": "Snack",
-    "pricePerUnit": "₹1,000 / kg",
     "form": "Ready to eat",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3557,7 +3513,6 @@
     "image": "/products/crispy-red-dragon-chips-main.webp",
     "imageSecondary": "/products/crispy-red-dragon-chips.webp",
     "badge": "Snack",
-    "pricePerUnit": "₹2,100 / kg",
     "form": "Ready to eat",
     "valueAddition": "Private label and custom pack sizes"
   },
@@ -3599,7 +3554,6 @@
     "image": "/products/crispy-pineapple-chips-main.webp",
     "imageSecondary": "/products/crispy-pineapple-chips.webp",
     "badge": "Snack",
-    "pricePerUnit": "₹3,000 / kg",
     "form": "Ready to eat",
     "valueAddition": "Private label and custom pack sizes"
   }

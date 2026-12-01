@@ -32,8 +32,6 @@ export interface Product {
   exportPotential?: number;
   /** Value addition options offered on this line. */
   valueAddition?: string;
-  /** Display price, e.g. "₹420 / kg". Absent means price on request. */
-  pricePerUnit?: string;
   /** Form / cut. Shown only when filled in. */
   form?: string;
   /** Crop Season. Shown only when filled in. */

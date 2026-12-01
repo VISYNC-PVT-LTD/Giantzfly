@@ -76,8 +76,12 @@ export async function POST(req: NextRequest) {
     });
 
     if (res.ok) return NextResponse.json({ success: true });
-  } catch {
+    // Status and error code only: provider messages can contain addresses.
+    const failure = await res.json().catch(() => null);
+    console.error(`enquiry: Brevo rejected the send, status ${res.status}, code ${failure?.code ?? "unknown"}`);
+  } catch (error) {
     // Do not expose or log provider payloads or buyer details.
+    console.error(`enquiry: send failed, ${error instanceof Error ? error.name : "unknown error"}`);
   }
   return NextResponse.json(
     { error: "We could not send your enquiry. Please try again or contact our team directly." },
