@@ -1204,74 +1204,74 @@ export const products: Product[] = [
 export const categories = [
   {
     slug: "whole-spices",
-    name: "Whole Spices",
+    name: "Whole spices",
     description:
-      "Premium whole spices sourced from trusted Indian growing regions and prepared to meet international quality standards.",
-    image: "/assets/categories/whole-spices.png",
+      "Whole Indian spices, sourced from established growing regions and supplied in export grades for importers, distributors and food manufacturers.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/d9fbb1d1a8cdaabb1954c6662d5dcf788d2de925-1200x1200.webp",
     highlights: ["Turmeric Fingers", "Red Chilli", "Black Pepper", "Green Cardamom"],
   },
   {
     slug: "powder-spices",
-    name: "Powder Spices & Nutritions",
+    name: "Ground spices",
     description:
-      "Finely ground Indian spices processed under controlled grinding and sieving for consistent quality, aroma, colour, mesh size and moisture. Suitable for food manufacturers, wholesalers, distributors and international buyers.",
-    image: "/assets/categories/powder-spices.png",
+      "Finely milled Indian spices with controlled colour, mesh size and moisture. Bulk supply and packaging options are available for manufacturers and distributors.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/0afa665c717239fa654f3affe9f8e89cdeb10507-1200x1200.webp",
     highlights: ["Turmeric Powder", "Red Chilli Powder", "Coriander Powder", "Cumin Powder"],
   },
   {
     slug: "vegetables",
-    name: "Fresh Vegetables",
+    name: "Fresh vegetables",
     description:
-      "Fresh Indian vegetables sourced from selected farms and suppliers, carefully sorted and graded for size and quality. Packed according to product and destination requirements, with suitable handling and temperature-controlled logistics for international shipments.",
-    image: "/assets/categories/vegetables.png",
+      "Seasonal Indian vegetables, sorted and graded to buyer specifications. Packing and temperature-controlled shipping are planned around the product and destination.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/cc91c971ab6f4f9012501159e9ee5cc8ccbc04ec-1200x1200.webp",
     highlights: ["Onion", "Garlic", "Ginger", "Fresh Coconut"],
   },
   {
     slug: "dry-fruits",
-    name: "Dry Fruits",
+    name: "Dried fruits & nuts",
     description:
-      "Carefully selected dry fruits sourced from trusted suppliers, with consistent quality, grading and packaging options for retail, wholesale and international buyers. Available in bulk, retail-ready and vacuum packaging formats according to buyer requirements.",
-    image: "/assets/categories/dry-fruits.png",
+      "Selected cashews, raisins, figs and dried coconut with grade choices for wholesale and food service. Bulk and retail-ready packing options are available.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/7b3fd707aa9bda48a47983d47f812926f558b0f1-1200x1200.webp",
     highlights: ["Cashew Nuts", "Raisins", "Dry Coconut", "Dried Figs"],
   },
   {
     slug: "makhana",
-    name: "Makhana & Others",
+    name: "Makhana (fox nuts)",
     description:
-      "Premium makhana sourced from Bihar, carefully processed and export-packed to deliver consistent quality, freshness and purity for international buyers.",
-    image: "/assets/categories/makhana.png",
+      "Fox nuts sourced from Bihar, India. Choose plain or flavoured options with bulk and private-label packing for importers and distributors.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/e7aecbd9578d56b386d177fa6db2cab94c648ef9-1200x1200.webp",
     highlights: ["Plain Makhana", "Flavoured Makhana", "Roasted Foxnuts", "Private Label Packs"],
   },
   {
     slug: "sprouted-atta",
-    name: "Sprouted Atta",
+    name: "Sprouted flours",
     description:
-      "Stone-milled flours from sprouted millets, wheat and pulses. Softer taste, easier digestion and supplied by weight from 2 kg, with packs from 50 g.",
-    image: "/assets/categories/sprouted-atta.png",
+      "Stone-milled flour made from sprouted millets, wheat and pulses. Available in bulk and retail pack sizes for food brands and distributors.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/85397dacee84b89e103cb9972b9c6dbc9b100c1a-1200x1200.webp",
     highlights: ["Jowar", "Ragi", "Bajra", "Wheat"],
   },
   {
     slug: "dehydrated-fruits",
-    name: "Dehydrated Fruits",
+    name: "Dehydrated fruits",
     description:
-      "Fruit slices and whole berries dehydrated to hold colour and flavour. Mango, pineapple, kiwi, strawberry, blueberry and more, ready for snacking, tea blends and bakery.",
-    image: "/assets/categories/dehydrated-fruits.png",
+      "Dried fruit slices and berries for snacks, bakery and beverage blends. Mango, pineapple, kiwi, strawberry and blueberry are among the available options.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/b6a8ea1f668c8a49b6c252d9c423e0b684dd5e86-1200x1200.webp",
     highlights: ["Alphonso Mango", "Pineapple", "Strawberry", "Blueberry"],
   },
   {
     slug: "fruit-powders",
-    name: "Fruit Powders",
+    name: "Fruit powders",
     description:
-      "Fine fruit powders for beverages, supplements, baby food and bakery, from amchur and banana to acai, blueberry and red dragon.",
-    image: "/assets/categories/fruit-powders.png",
+      "Fruit powders for beverage, bakery and ingredient applications. Ask about available varieties, grades and packing for your market.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/b54ed94cd9bbe784b124758606397caeb0fefdc7-1200x1200.webp",
     highlights: ["Amchur", "Acai Berry", "Blueberry", "Banana"],
   },
   {
     slug: "dehydrated-vegetables",
-    name: "Dehydrated Vegetables",
+    name: "Dehydrated vegetables",
     description:
-      "Karela, bhindi, amla, lemon and tomato slices, cuts and shreds, dehydrated for long shelf life and quick rehydration.",
-    image: "/assets/categories/dehydrated-vegetables.png",
+      "Dehydrated vegetable slices, cuts and shreds for food manufacturing and food service, with convenient storage and rehydration.",
+    image: "https://cdn.sanity.io/images/ncabnmu6/production/39328c1ee6da483c41466d4aaf5aed6d0f4949ac-1200x1200.webp",
     highlights: ["Karela", "Bhindi", "Amla", "Tomato"],
   },
 ] as const;

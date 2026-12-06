@@ -1,4 +1,4 @@
-const productFields = `
+export const productFields = `
   _id,
   id,
   "slug": slug.current,
@@ -54,6 +54,17 @@ export const productsByCategoryQuery = `
 export const allProductsQuery = `
 *[_type == "product" && !(_id in path("drafts.**")) && !(_id in path("versions.**"))] | order(name asc){${productFields}}
 `;
+
+const searchableProducts = `
+  _type == "product" && !(_id in path("drafts.**")) && !(_id in path("versions.**")) &&
+  ($search == "" || lower(name) match $search || lower(category) match $search || lower(origin) match $search || count(tags[lower(@) match $search]) > 0)
+`;
+
+export const productsPageQuery = `
+*[${searchableProducts}] | order(name asc)[$start...$end]{${productFields}}
+`;
+
+export const productsPageCountQuery = `count(*[${searchableProducts}])`;
 
 export const allReviewsQuery = `
 *[_type == "review"] | order(date desc){
